@@ -1,723 +1,6 @@
 {
- "updatedAt": "2026-11-27T09:00:00-05:00",
+ "updatedAt": "2026-11-30T09:00:00-05:00",
  "events": [
-  {
-   "id": "dice-g7obg6",
-   "title": "LATE NIGHT GROOVE w/ KOFLA, PHANTOM & FRANKLIN SANTANA",
-   "lineup": "KOFLA, PHANTOM, Franklin Santana",
-   "artists": [
-    "KOFLA",
-    "PHANTOM",
-    "Franklin Santana"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "LISTEN",
-   "area": "Brooklyn",
-   "start": "2026-11-27T04:00:00-05:00",
-   "source": "dice",
-   "price": "$45.32",
-   "priceMin": 45.32,
-   "url": "https://dice.fm/event/g7obg6-late-night-groove-w-special-guest-phantom-27th-nov-listen-new-york-city-tickets"
-  },
-  {
-   "id": "ra-2595177",
-   "title": "Happy Hour: Flash Sale with Tdy",
-   "lineup": "Tdy (1)",
-   "artists": [
-    "Tdy (1)"
-   ],
-   "genres": [
-    "techno",
-    "trance"
-   ],
-   "venue": "Bossa Nova Civic Club",
-   "area": "Brooklyn",
-   "start": "2026-11-27T19:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2595177"
-  },
-  {
-   "id": "shotgun-feedbk-with-greta-kurilo",
-   "title": "Feedbk With Greta, Kurilo",
-   "lineup": "Greta, Kurilo",
-   "artists": [
-    "Greta",
-    "Kurilo"
-   ],
-   "genres": [
-    "minimal house",
-    "techno"
-   ],
-   "venue": "feedbk",
-   "area": "Brooklyn",
-   "start": "2026-11-27T19:00:00-05:00",
-   "source": "shotgun",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://shotgun.live/en/events/feedbk-with-greta-kurilo"
-  },
-  {
-   "id": "ra-2575298",
-   "title": "CHERRY POP w Nadine + Rider",
-   "lineup": "Rider",
-   "artists": [
-    "Rider"
-   ],
-   "genres": [
-    "electro",
-    "post-punk"
-   ],
-   "venue": "Gabriela",
-   "area": "Brooklyn",
-   "start": "2026-11-27T21:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2575298"
-  },
-  {
-   "id": "ra-2586751",
-   "title": "Club Rawhide FRIDAY NIGHT 11.27.26 with Lauren Flax, Tommy Hart, Ben Wagner",
-   "lineup": "Lauren Flax, Tommy Hart, Ben Wagner",
-   "artists": [
-    "Lauren Flax",
-    "Tommy Hart",
-    "Ben Wagner"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Club Rawhide",
-   "area": "Manhattan",
-   "start": "2026-11-27T21:00:00-05:00",
-   "source": "ra",
-   "price": "$30",
-   "priceMin": 30,
-   "url": "https://ra.co/events/2586751"
-  },
-  {
-   "id": "ra-2590398",
-   "title": "MNTK",
-   "lineup": "EESH",
-   "artists": [
-    "EESH"
-   ],
-   "genres": [
-    "electro",
-    "house"
-   ],
-   "venue": "Filthy Diamond",
-   "area": "Brooklyn",
-   "start": "2026-11-27T21:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2590398"
-  },
-  {
-   "id": "dice-lqa8qp",
-   "title": "MIJA INVITES : MRD, FLASH GEA & SLOWDANCEXO",
-   "lineup": "Mija, MRD, Flash Gea, SLOWDANCEXO",
-   "artists": [
-    "Mija",
-    "MRD",
-    "Flash Gea",
-    "SLOWDANCEXO"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "The Chocolate Factory",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "dice",
-   "price": "$31.16",
-   "priceMin": 31.16,
-   "url": "https://dice.fm/event/lqa8qp-mija-invites-mrd-flash-gea-slowdancexo-27th-nov-the-chocolate-factory-new-york-city-tickets"
-  },
-  {
-   "id": "eventbrite-2003559298797",
-   "title": "Refuge Friday: Patrice B\u00e4umel, Simon Vuarambon",
-   "lineup": "Patrice B\u00e4umel, Simon Vuarambon",
-   "artists": [
-    "Patrice B\u00e4umel",
-    "Simon Vuarambon"
-   ],
-   "genres": [],
-   "venue": "Refuge",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "eventbrite",
-   "price": "$35",
-   "priceMin": 35,
-   "url": "https://www.eventbrite.com/e/refuge-friday-patrice-baumel-simon-vuarambon-tickets-2003559298797"
-  },
-  {
-   "id": "ra-2523865",
-   "title": "Luciid",
-   "lineup": "Luciid, ELIVVATE",
-   "artists": [
-    "Luciid",
-    "ELIVVATE"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "SILO",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "$15",
-   "priceMin": 15,
-   "url": "https://ra.co/events/2523865"
-  },
-  {
-   "id": "ra-2549125",
-   "title": "Club Night: AceMo & Swami Sound (live), GENG PTP, Princess Peggie",
-   "lineup": "AceMo, Swami Sound, Princess Peggie",
-   "artists": [
-    "AceMo",
-    "Swami Sound",
-    "Princess Peggie"
-   ],
-   "genres": [
-    "bass",
-    "techno"
-   ],
-   "venue": "Nowadays",
-   "area": "Queens",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "$20",
-   "priceMin": 20,
-   "url": "https://ra.co/events/2549125"
-  },
-  {
-   "id": "ra-2575359",
-   "title": "Sector of Groove presents: CONVERGENCE",
-   "lineup": "a.gar, MyCube, N\u00f6el Black, Pablo Vitale, S\u00e0udade, Wren's Lullaby",
-   "artists": [
-    "a.gar",
-    "MyCube",
-    "N\u00f6el Black",
-    "Pablo Vitale",
-    "S\u00e0udade",
-    "Wren's Lullaby"
-   ],
-   "genres": [
-    "minimal techno",
-    "techno"
-   ],
-   "venue": "The Deep End",
-   "area": "Queens",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "$15",
-   "priceMin": 15,
-   "url": "https://ra.co/events/2575359"
-  },
-  {
-   "id": "ra-2583025",
-   "title": "Affect: 2 Year Anniversary",
-   "lineup": "Matt Pace, Nico Noir, Ryan Maxwell",
-   "artists": [
-    "Matt Pace",
-    "Nico Noir",
-    "Ryan Maxwell"
-   ],
-   "genres": [
-    "house",
-    "minimal"
-   ],
-   "venue": "Laissez Faire",
-   "area": "Manhattan",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2583025"
-  },
-  {
-   "id": "ra-2585716",
-   "title": "t\u00e9Q: BF Mike Trotter // David Ohana Aviance",
-   "lineup": "Michael Trotter, David Ohana Aviance",
-   "artists": [
-    "Michael Trotter",
-    "David Ohana Aviance"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "KEYBAR",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2585716"
-  },
-  {
-   "id": "ra-2591843",
-   "title": "333 House presents: Mariiin",
-   "lineup": "Mariiin, J. Richards, Very J, Rana Iravani",
-   "artists": [
-    "Mariiin",
-    "J. Richards",
-    "Very J",
-    "Rana Iravani"
-   ],
-   "genres": [
-    "minimal",
-    "techno"
-   ],
-   "venue": "TBA - 333",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2591843"
-  },
-  {
-   "id": "ra-2593144",
-   "title": "Into: Haven",
-   "lineup": "Freaky Frank",
-   "artists": [
-    "Freaky Frank"
-   ],
-   "genres": [
-    "minimal",
-    "tech house"
-   ],
-   "venue": "Haven Lounge",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2593144"
-  },
-  {
-   "id": "shotgun-night-day-janina-peachlyfe-yazzus-julia-govor-more",
-   "title": "Night & Day: Janina, Peachlyfe, Yazzus, 98dots+ More",
-   "lineup": "Annie Lew, Janina, Jek, 98dots, Peachlyfe, Yazzus",
-   "artists": [
-    "Annie Lew",
-    "Janina",
-    "Jek",
-    "98dots",
-    "Peachlyfe",
-    "Yazzus",
-    "Adriana Ruas",
-    "Alfonsvs"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Signal",
-   "area": "Brooklyn",
-   "start": "2026-11-27T22:00:00-05:00",
-   "source": "shotgun",
-   "price": "$28.38",
-   "priceMin": 28.38,
-   "url": "https://shotgun.live/en/events/night-day-janina-peachlyfe-yazzus-julia-govor-more"
-  },
-  {
-   "id": "dice-l8p2rw",
-   "title": "Anthony Linell, Jin Synth / Trailcam, 320 / R Gamble & Scallywag",
-   "lineup": "Anthony Linell, Jin Synth, Trailcam, 320, R Gamble, Scallywag",
-   "artists": [
-    "Anthony Linell",
-    "Jin Synth",
-    "Trailcam",
-    "320",
-    "R Gamble",
-    "Scallywag"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "Public Records",
-   "area": "Brooklyn",
-   "start": "2026-11-27T23:00:00-05:00",
-   "source": "dice",
-   "price": "$21.63",
-   "priceMin": 21.63,
-   "url": "https://dice.fm/event/l8p2rw-anthony-linell-jin-synth-trailcam-320-r-gamble-scallywag-27th-nov-public-records-new-york-tickets"
-  },
-  {
-   "id": "ra-2589789",
-   "title": "Golden Record NYC presents Kiyoshi and Clovis All Night",
-   "lineup": "Kiyoshi, Clovis",
-   "artists": [
-    "Kiyoshi",
-    "Clovis"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Green Room NYC",
-   "area": "Brooklyn",
-   "start": "2026-11-27T23:00:00-05:00",
-   "source": "ra",
-   "price": "$20",
-   "priceMin": 20,
-   "url": "https://ra.co/events/2589789"
-  },
-  {
-   "id": "dice-aabrm7",
-   "title": "AMNESIA w/ ALEJANDRO ARCE",
-   "lineup": "Alejandro Arce",
-   "artists": [
-    "Alejandro Arce"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "LISTEN",
-   "area": "Brooklyn",
-   "start": "2026-11-28T04:00:00-05:00",
-   "source": "dice",
-   "price": "$33.99",
-   "priceMin": 33.99,
-   "url": "https://dice.fm/event/aabrm7-amnesia-w-alejandro-arce-28th-nov-listen-new-york-city-tickets"
-  },
-  {
-   "id": "eventbrite-2004743242003",
-   "title": "SATURDAY MORNING AFTER PARTY 4AM \u25cf OSCAR MULA \u25cf ALEJO GARCIA & DAVID B2B G",
-   "lineup": "Oscar Mula, Alejo Garcia, David Macias, GOLFREE",
-   "artists": [
-    "Oscar Mula",
-    "Alejo Garcia",
-    "David Macias",
-    "GOLFREE"
-   ],
-   "genres": [],
-   "venue": "Brooklyn Warehouse",
-   "area": "Brooklyn",
-   "start": "2026-11-28T04:00:00-05:00",
-   "source": "eventbrite",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://www.eventbrite.com/e/saturday-morning-after-party-4am-oscar-mula-alejo-garcia-david-b2b-g-tickets-2004743242003"
-  },
-  {
-   "id": "shotgun-longform-feedbk",
-   "title": "Feedbk X Discarded Gems With Daura, Ancut [Longform]",
-   "lineup": "Daura, Ancut",
-   "artists": [
-    "Daura",
-    "Ancut"
-   ],
-   "genres": [
-    "minimal house",
-    "techno"
-   ],
-   "venue": "feedbk",
-   "area": "Brooklyn",
-   "start": "2026-11-28T19:00:00-05:00",
-   "source": "shotgun",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://shotgun.live/en/events/longform-feedbk"
-  },
-  {
-   "id": "ra-2588854",
-   "title": "The Unity Project Showcase",
-   "lineup": "TSUMO, DJ Tones",
-   "artists": [
-    "TSUMO",
-    "DJ Tones"
-   ],
-   "genres": [
-    "house",
-    "minimal"
-   ],
-   "venue": "Pixelated Records",
-   "area": "Queens",
-   "start": "2026-11-28T20:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2588854"
-  },
-  {
-   "id": "ra-2583211",
-   "title": "Fortune Signal Label Night: Headphones Girl",
-   "lineup": "Headphones Girl, D.D. Curry, Quantreau, DJ Fang",
-   "artists": [
-    "Headphones Girl",
-    "D.D. Curry",
-    "Quantreau",
-    "DJ Fang"
-   ],
-   "genres": [
-    "bass",
-    "electro"
-   ],
-   "venue": "Honey's",
-   "area": "Brooklyn",
-   "start": "2026-11-28T21:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2583211"
-  },
-  {
-   "id": "ra-2586756",
-   "title": "Club Rawhide SATURDAY NIGHT 11.28.26 with Tom Peters, Gbenga, Jen DM",
-   "lineup": "Tom Peters, Gbenga",
-   "artists": [
-    "Tom Peters",
-    "Gbenga"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Club Rawhide",
-   "area": "Manhattan",
-   "start": "2026-11-28T21:00:00-05:00",
-   "source": "ra",
-   "price": "$30",
-   "priceMin": 30,
-   "url": "https://ra.co/events/2586756"
-  },
-  {
-   "id": "ra-2588538",
-   "title": "G I N A // ALL NIGHT LONG",
-   "lineup": "G I N A",
-   "artists": [
-    "G I N A"
-   ],
-   "genres": [
-    "acid",
-    "techno"
-   ],
-   "venue": "Gabriela",
-   "area": "Brooklyn",
-   "start": "2026-11-28T21:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2588538"
-  },
-  {
-   "id": "ra-2575386",
-   "title": "Pressure: Derrick Carter, Charlene Incarnate (Live), Rush Davis + Play Me Techno",
-   "lineup": "Derrick Carter, Rush Davis, SKIN CONTACT, Feonix (2), human plushie, Trinity Forever",
-   "artists": [
-    "Derrick Carter",
-    "Rush Davis",
-    "SKIN CONTACT",
-    "Feonix (2)",
-    "human plushie",
-    "Trinity Forever"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Paragon",
-   "area": "Brooklyn",
-   "start": "2026-11-28T21:30:00-05:00",
-   "source": "ra",
-   "price": "$25",
-   "priceMin": 25,
-   "url": "https://ra.co/events/2575386"
-  },
-  {
-   "id": "dice-99e9a9",
-   "title": "Mathame",
-   "lineup": "Mathame",
-   "artists": [
-    "Mathame"
-   ],
-   "genres": [
-    "melodic techno",
-    "techno"
-   ],
-   "venue": "Pacha New York",
-   "area": "Brooklyn",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "dice",
-   "price": "$122.54",
-   "priceMin": 122.54,
-   "url": "https://dice.fm/event/99e9a9-mathame-28th-nov-pacha-new-york-new-york-city-tickets"
-  },
-  {
-   "id": "dice-l8726p",
-   "title": "Space 92 *3hr Set* with Charles D",
-   "lineup": "Space 92, Charles D, Medina",
-   "artists": [
-    "Space 92",
-    "Charles D",
-    "Medina"
-   ],
-   "genres": [
-    "peak-time techno",
-    "techno"
-   ],
-   "venue": "99 Scott - Main Room",
-   "area": "Brooklyn",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "dice",
-   "price": "$37.23",
-   "priceMin": 37.23,
-   "url": "https://dice.fm/event/l8726p-space-92-3hr-set-with-charles-d-28th-nov-99-scott-main-room-new-york-tickets"
-  },
-  {
-   "id": "ra-2581732",
-   "title": "PAN!C ROOM X DJ SWISHA",
-   "lineup": "DJ SWISHA, WADDLE, y2aura, NIJEII",
-   "artists": [
-    "DJ SWISHA",
-    "WADDLE",
-    "y2aura",
-    "NIJEII"
-   ],
-   "genres": [
-    "ghetto tech",
-    "techno"
-   ],
-   "venue": "Bossa Nova Civic Club",
-   "area": "Brooklyn",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "ra",
-   "price": "$10",
-   "priceMin": 10,
-   "url": "https://ra.co/events/2581732"
-  },
-  {
-   "id": "ra-2588683",
-   "title": "FRIENDSGIVING SATURDAY - boyyyish, Haruka, and Kandylion",
-   "lineup": "boyyyish, Haruka, Kandylion",
-   "artists": [
-    "boyyyish",
-    "Haruka",
-    "Kandylion"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Bar  Milagro",
-   "area": "Brooklyn",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2588683"
-  },
-  {
-   "id": "ra-2588786",
-   "title": "ReSolute 19th Anniversary (New Date)",
-   "lineup": "Connie, Lauren Ritter, Maksim, Matt Foley, O.BEE, Orazio Rispo",
-   "artists": [
-    "Connie",
-    "Lauren Ritter",
-    "Maksim",
-    "Matt Foley",
-    "O.BEE",
-    "Orazio Rispo",
-    "Rasho",
-    "Shvili"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "H0L0",
-   "area": "Queens",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "ra",
-   "price": "$25",
-   "priceMin": 25,
-   "url": "https://ra.co/events/2588786"
-  },
-  {
-   "id": "ra-2591852",
-   "title": "333 House presents: Caim",
-   "lineup": "Caim, Mindskip, Woreq, Dani Moon",
-   "artists": [
-    "Caim",
-    "Mindskip",
-    "Woreq",
-    "Dani Moon"
-   ],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "TBA - 333",
-   "area": "Brooklyn",
-   "start": "2026-11-28T22:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2591852"
-  },
-  {
-   "id": "ra-2586553",
-   "title": "The EURODANCE Party",
-   "lineup": "",
-   "artists": [],
-   "genres": [
-    "club",
-    "techno"
-   ],
-   "venue": "Market Hotel",
-   "area": "Brooklyn",
-   "start": "2026-11-28T23:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2586553"
-  },
-  {
-   "id": "ra-2559684",
-   "title": "Sunday Service With Tauceti & Lea Node",
-   "lineup": "Tauceti (FR), Lea Node",
-   "artists": [
-    "Tauceti (FR)",
-    "Lea Node"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "TBA - Brooklyn Warehouse",
-   "area": "Brooklyn",
-   "start": "2026-11-29T03:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2559684"
-  },
-  {
-   "id": "eventbrite-2005507518976",
-   "title": "SUNDAY MORNING AFTER PARTY 4AM \u25cf SPECIAL GUEST \u25cf TAUCETI \u25cf LEA NODE",
-   "lineup": "Tauceti, Lea Node",
-   "artists": [
-    "Tauceti",
-    "Lea Node"
-   ],
-   "genres": [],
-   "venue": "Brooklyn Warehouse",
-   "area": "Brooklyn",
-   "start": "2026-11-29T04:00:00-05:00",
-   "source": "eventbrite",
-   "price": "$30",
-   "priceMin": 30,
-   "url": "https://www.eventbrite.com/e/sunday-morning-after-party-4am-special-guest-tauceti-lea-node-tickets-2005507518976"
-  },
   {
    "id": "dice-bvlabg",
    "title": "Open Decks w/ Steen & Life After Trance",
@@ -727,6 +10,8 @@
     "Life After Trance"
    ],
    "genres": [
+    "acid",
+    "industrial",
     "techno"
    ],
    "venue": "SILO Brooklyn",
@@ -747,6 +32,7 @@
     "Nuisance"
    ],
    "genres": [
+    "acid",
     "techno"
    ],
    "venue": "SILO Brooklyn",
@@ -775,6 +61,26 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2585498"
+  },
+  {
+   "id": "dice-99en5d",
+   "title": "Off The Record - Tuesday Sessions at PUBLIC Hotel",
+   "lineup": "ARI, &ILY, ROCKO",
+   "artists": [
+    "ARI",
+    "&ILY",
+    "ROCKO"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "ArtSpace",
+   "area": "Manhattan",
+   "start": "2026-12-01T23:00:00-05:00",
+   "source": "dice",
+   "price": "$33.99",
+   "priceMin": 33.99,
+   "url": "https://dice.fm/event/99en5d-off-the-record-tuesday-sessions-at-public-hotel-1st-dec-artspace-new-york-city-tickets"
   },
   {
    "id": "ra-2570006",
@@ -849,26 +155,6 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2585354"
-  },
-  {
-   "id": "shotgun-feedbk-with-jeff-evans-and-gwansky",
-   "title": "Feedbk With Jeff Evans And Gwansky",
-   "lineup": "Jeff Evans, Gwansky, Jota",
-   "artists": [
-    "Jeff Evans",
-    "Gwansky",
-    "Jota"
-   ],
-   "genres": [
-    "minimal house"
-   ],
-   "venue": "feedbk",
-   "area": "Brooklyn",
-   "start": "2026-12-03T19:00:00-05:00",
-   "source": "shotgun",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://shotgun.live/en/events/feedbk-with-jeff-evans-and-gwansky"
   },
   {
    "id": "ra-2527663",
@@ -964,6 +250,26 @@
    "url": "https://ra.co/events/2593014"
   },
   {
+   "id": "dice-qnxbv9",
+   "title": "Lounge Sessions (Main Room Event, Free w/ RSVP)",
+   "lineup": "Anthony Romano, AROD, Lefti",
+   "artists": [
+    "Anthony Romano",
+    "AROD",
+    "Lefti"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "SILO Brooklyn",
+   "area": "Brooklyn",
+   "start": "2026-12-03T22:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/qnxbv9-lounge-sessions-main-room-event-free-w-rsvp-3rd-dec-silo-brooklyn-brooklyn-tickets"
+  },
+  {
    "id": "ra-2582939",
    "title": "Synthicide with The Muses, Daisy O'Dell, Andi",
    "lineup": "Daisy O'Dell, Andi",
@@ -1001,26 +307,6 @@
    "price": "$21.63",
    "priceMin": 21.63,
    "url": "https://dice.fm/event/x9vbra-facetime-victor-calderone-techno-set-eric-umble-3rd-dec-public-records-new-york-tickets"
-  },
-  {
-   "id": "shotgun-feedbk-with-taiga-mazko",
-   "title": "Feedbk With Taiga + Mazko",
-   "lineup": "Ta\u00efga, Camilla, Mazk\u00f8",
-   "artists": [
-    "Ta\u00efga",
-    "Camilla",
-    "Mazk\u00f8"
-   ],
-   "genres": [
-    "minimal house"
-   ],
-   "venue": "feedbk",
-   "area": "Brooklyn",
-   "start": "2026-12-04T19:00:00-05:00",
-   "source": "shotgun",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://shotgun.live/en/events/feedbk-with-taiga-mazko"
   },
   {
    "id": "ra-2587832",
@@ -1086,37 +372,36 @@
    "url": "https://ra.co/events/2593447"
   },
   {
-   "id": "dice-3kq5dg",
-   "title": "Night & Day: Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa",
-   "lineup": "Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa",
+   "id": "dice-2wayeo",
+   "title": "Club Night: Linska with DREYA V",
+   "lineup": "Linska, DREYA V",
    "artists": [
-    "Lena Willikens",
-    "Byron Yeates",
-    "Noizar",
-    "Kurilo",
-    "Mariposa"
+    "Linska",
+    "DREYA V"
    ],
    "genres": [
+    "minimal",
     "techno"
    ],
-   "venue": "Signal",
+   "venue": "99 Scott - Main Room",
    "area": "Brooklyn",
    "start": "2026-12-04T22:00:00-05:00",
    "source": "dice",
    "price": "$28.33",
    "priceMin": 28.33,
-   "url": "https://dice.fm/event/3kq5dg-night-day-lena-willikens-byron-yeates-noizar-kurilo-mariposa-4th-dec-signal-new-york-city-tickets"
+   "url": "https://dice.fm/event/2wayeo-club-night-linska-with-dreya-v-4th-dec-99-scott-main-room-new-york-tickets"
   },
   {
    "id": "dice-ekgb2w",
    "title": "MRAK",
-   "lineup": "MRAK",
+   "lineup": "MRAK, Layla Benitez, Belladonna",
    "artists": [
-    "MRAK"
+    "MRAK",
+    "Layla Benitez",
+    "Belladonna"
    ],
    "genres": [
-    "melodic techno",
-    "techno"
+    "melodic techno"
    ],
    "venue": "Pacha New York",
    "area": "Brooklyn",
@@ -1125,26 +410,6 @@
    "price": "$68.96",
    "priceMin": 68.96,
    "url": "https://dice.fm/event/ekgb2w-mrak-4th-dec-pacha-new-york-new-york-city-tickets"
-  },
-  {
-   "id": "grayarea-linska-and-guests-dec-4-2026",
-   "title": "Linska with Dreya V",
-   "lineup": "Linska, Dreya V",
-   "artists": [
-    "Linska",
-    "Dreya V"
-   ],
-   "genres": [
-    "tech house",
-    "techno"
-   ],
-   "venue": "99 Scott",
-   "area": "Brooklyn",
-   "start": "2026-12-04T22:00:00-05:00",
-   "source": "grayarea",
-   "price": "$28.33",
-   "priceMin": 28.33,
-   "url": "https://grayarea.co/events/linska-and-guests-dec-4-2026"
   },
   {
    "id": "ra-2471768",
@@ -1251,22 +516,65 @@
   {
    "id": "shotgun-heathermax-genesis-evangelion",
    "title": "Heathermax Genesis: Evangelion",
-   "lineup": "Heathermax",
+   "lineup": "Heathermax, Guai Er, Skadi, Maxim, Ohm",
    "artists": [
-    "Heathermax"
+    "Heathermax",
+    "Guai Er",
+    "Skadi",
+    "Maxim",
+    "Ohm"
    ],
    "genres": [
     "bass",
     "eurodance",
     "techno"
    ],
-   "venue": "Secret location, Brooklyn",
+   "venue": "Secret location",
    "area": "Brooklyn",
    "start": "2026-12-04T22:00:00-05:00",
    "source": "shotgun",
    "price": "Sold out",
    "priceMin": null,
    "url": "https://shotgun.live/en/events/heathermax-genesis-evangelion"
+  },
+  {
+   "id": "shotgun-night-day-24-h-ateq-caim-daura-eris-gnmr-more-2",
+   "title": "Night & Day: Lena Willikens, Byron Yeates, Noizar, + More",
+   "lineup": "Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa",
+   "artists": [
+    "Lena Willikens",
+    "Byron Yeates",
+    "Noizar",
+    "Kurilo",
+    "Mariposa"
+   ],
+   "genres": [],
+   "venue": "Signal",
+   "area": "Brooklyn",
+   "start": "2026-12-04T22:00:00-05:00",
+   "source": "shotgun",
+   "price": "$28.38",
+   "priceMin": 28.38,
+   "url": "https://shotgun.live/en/events/night-day-24-h-ateq-caim-daura-eris-gnmr-more-2"
+  },
+  {
+   "id": "dice-532bd8",
+   "title": "100 Above: Gian-Paul & Dayna C",
+   "lineup": "Gian-Paul, Dayna C",
+   "artists": [
+    "Gian-Paul",
+    "Dayna C"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "Marquee Skydeck at Edge Hudson Yards",
+   "area": "Manhattan",
+   "start": "2026-12-04T23:00:00-05:00",
+   "source": "dice",
+   "price": "$55.52",
+   "priceMin": 55.52,
+   "url": "https://dice.fm/event/532bd8-100-above-gian-paul-dayna-c-4th-dec-marquee-skydeck-at-edge-hudson-yards-new-york-city-tickets"
   },
   {
    "id": "dice-693m63",
@@ -1280,18 +588,33 @@
     "e-Lite"
    ],
    "genres": [
-    "ambient",
-    "bass",
-    "breaks",
     "techno"
    ],
    "venue": "Public Records",
    "area": "Brooklyn",
    "start": "2026-12-04T23:00:00-05:00",
    "source": "dice",
-   "price": "$21.63",
-   "priceMin": 21.63,
+   "price": "$23.69",
+   "priceMin": 23.69,
    "url": "https://dice.fm/event/693m63-gigi-fm-mui-mui-markus-suckut-julia-govor-e-lite-4th-dec-public-records-new-york-tickets"
+  },
+  {
+   "id": "dice-av8kdd",
+   "title": "Michael Simpson",
+   "lineup": "Michael Simpson",
+   "artists": [
+    "Michael Simpson"
+   ],
+   "genres": [
+    "electro"
+   ],
+   "venue": "Somewhere Nowhere NYC",
+   "area": "Manhattan",
+   "start": "2026-12-04T23:00:00-05:00",
+   "source": "dice",
+   "price": "$39.84",
+   "priceMin": 39.84,
+   "url": "https://dice.fm/event/av8kdd-michael-simpson-4th-dec-somewhere-nowhere-nyc-new-york-tickets"
   },
   {
    "id": "ra-2576762",
@@ -1319,8 +642,12 @@
   {
    "id": "ra-2581255",
    "title": "CRUSH3d nyc debut",
-   "lineup": "",
-   "artists": [],
+   "lineup": "CRUSH3d, Eev Frances, sh4dows",
+   "artists": [
+    "CRUSH3d",
+    "Eev Frances",
+    "sh4dows"
+   ],
    "genres": [
     "ebm",
     "experimental"
@@ -1357,7 +684,7 @@
   },
   {
    "id": "ra-2593380",
-   "title": "LIMINAL \u2014 Ambient Slush Dub Techno Deep Listening \u00b7 FLINTA*-Only DJs",
+   "title": "\u200bLIMINAL \u2014 Ambient Slush Dub Techno Deep Listening \u00b7 FLINTA*-Only DJs",
    "lineup": "Cow Tools, 1ol1v1a, Megan Rosengarten",
    "artists": [
     "Cow Tools",
@@ -1377,14 +704,35 @@
    "url": "https://ra.co/events/2593380"
   },
   {
+   "id": "shotgun-archivio-records-bushwacka-storm-dat-1994-lp-release",
+   "title": "Archivio Records: Bushwacka - \u2018Storm Dat (1994)\u2019 Release",
+   "lineup": "Daniel Dutts, Bushwacka!, Sasha, La Vega",
+   "artists": [
+    "Daniel Dutts",
+    "Bushwacka!",
+    "Sasha",
+    "La Vega"
+   ],
+   "genres": [
+    "minimal techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-05T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/archivio-records-bushwacka-storm-dat-1994-lp-release"
+  },
+  {
    "id": "dice-eo9wpw",
    "title": "Liminal Collective: Kitty Flip",
-   "lineup": "Kitty Flip, Sammy Legs, baby-g, Chillosophy",
+   "lineup": "ACIDMOM, Chillosophy, Sammy Legs, baby-g",
    "artists": [
-    "Kitty Flip",
+    "ACIDMOM",
+    "Chillosophy",
     "Sammy Legs",
-    "baby-g",
-    "Chillosophy"
+    "baby-g"
    ],
    "genres": [
     "techno"
@@ -1406,7 +754,6 @@
     "Maceo Plex"
    ],
    "genres": [
-    "house",
     "techno"
    ],
    "venue": "Pacha New York",
@@ -1499,46 +846,20 @@
    "url": "https://ra.co/events/2581881"
   },
   {
-   "id": "dice-bvldwg",
-   "title": "Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley",
-   "lineup": "Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis, Matt Foley",
-   "artists": [
-    "Oshana",
-    "Maxime dB",
-    "Hugo Martinez",
-    "Bella Mutino",
-    "Clovis",
-    "Matt Foley"
-   ],
+   "id": "dice-g7ob35",
+   "title": "Party For Palestine",
+   "lineup": "",
+   "artists": [],
    "genres": [
-    "electro",
     "techno"
    ],
-   "venue": "Signal",
+   "venue": "Happyfun Hideaway",
    "area": "Brooklyn",
    "start": "2026-12-05T22:00:00-05:00",
    "source": "dice",
-   "price": "$28.33",
-   "priceMin": 28.33,
-   "url": "https://dice.fm/event/bvldwg-oshana-maxime-db-hugo-martinez-bella-mutino-clovis-b2b-matt-foley-5th-dec-signal-new-york-city-tickets"
-  },
-  {
-   "id": "eventbrite-2003559518454",
-   "title": "Refuge Saturday: Stacey Pullen, Isaac Carter, Jacky Sommer & Surprise Guest",
-   "lineup": "Stacey Pullen, Isaac Carter, Jacky Sommer",
-   "artists": [
-    "Stacey Pullen",
-    "Isaac Carter",
-    "Jacky Sommer"
-   ],
-   "genres": [],
-   "venue": "Refuge",
-   "area": "Brooklyn",
-   "start": "2026-12-05T22:00:00-05:00",
-   "source": "eventbrite",
-   "price": "$25",
-   "priceMin": 25,
-   "url": "https://www.eventbrite.com/e/refuge-saturday-stacey-pullen-isaac-carter-jacky-sommer-surprise-guest-tickets-2003559518454"
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/g7ob35-party-for-palestine-5th-dec-happyfun-hideaway-new-york-city-tickets"
   },
   {
    "id": "ra-2384560",
@@ -1631,16 +952,59 @@
    "url": "https://ra.co/events/2584253"
   },
   {
+   "id": "shotgun-galcher-lustwerk-live-ace-mo-lauren-flax-devoye-2",
+   "title": "Oshana, Maxime Db, Hugo Martinez, Bella Mutino + More",
+   "lineup": "Oshana, Maxime DB, Hugo Martinez, Bella Mutino, Clovis, Matt Foley",
+   "artists": [
+    "Oshana",
+    "Maxime DB",
+    "Hugo Martinez",
+    "Bella Mutino",
+    "Clovis",
+    "Matt Foley"
+   ],
+   "genres": [],
+   "venue": "Signal",
+   "area": "Brooklyn",
+   "start": "2026-12-05T22:00:00-05:00",
+   "source": "shotgun",
+   "price": "$28.38",
+   "priceMin": 28.38,
+   "url": "https://shotgun.live/en/events/galcher-lustwerk-live-ace-mo-lauren-flax-devoye-2"
+  },
+  {
+   "id": "dice-7835m9",
+   "title": "Off The Record At Public Hotel",
+   "lineup": "Chckmate, Sebastien Das, Hermina, Dabittan, Kran, Gabo",
+   "artists": [
+    "Chckmate",
+    "Sebastien Das",
+    "Hermina",
+    "Dabittan",
+    "Kran",
+    "Gabo",
+    "Laeticia De Valer",
+    "Natalia Bir"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "ArtSpace",
+   "area": "Manhattan",
+   "start": "2026-12-05T22:30:00-05:00",
+   "source": "dice",
+   "price": "$33.99",
+   "priceMin": 33.99,
+   "url": "https://dice.fm/event/7835m9-off-the-record-at-public-hotel-5th-dec-artspace-new-york-city-tickets"
+  },
+  {
    "id": "dice-aab28q",
    "title": "STANK.BK",
-   "lineup": "THEE ARIES, PETRICHOR, WILL JACK, CHEEKY PETE, RHYS, SPENCER ADAM",
+   "lineup": "Petrichor, Will Jack, Thee Aries",
    "artists": [
-    "THEE ARIES",
-    "PETRICHOR",
-    "WILL JACK",
-    "CHEEKY PETE",
-    "RHYS",
-    "SPENCER ADAM"
+    "Petrichor",
+    "Will Jack",
+    "Thee Aries"
    ],
    "genres": [
     "techno"
@@ -1649,26 +1013,26 @@
    "area": "Brooklyn",
    "start": "2026-12-05T22:30:00-05:00",
    "source": "dice",
-   "price": "$15.00",
+   "price": "$15",
    "priceMin": 15,
    "url": "https://dice.fm/event/aab28q-stankbk-5th-dec-cmon-everybody-new-york-tickets"
   },
   {
    "id": "eventbrite-2004484033704",
    "title": "DOST ELSEWHERE TAKEOVER",
-   "lineup": "Zainab, Banglaboy, DJ IMG, Rajid Selim, Arini, Dipto",
+   "lineup": "Zainab, Banglaboy, DJ Ing, Rajid Selim, Arini, Dipto",
    "artists": [
     "Zainab",
     "Banglaboy",
-    "DJ IMG",
+    "DJ Ing",
     "Rajid Selim",
     "Arini",
     "Dipto",
     "Farooque Bhai",
-    "Ur Kammani",
-    "Eshie",
+    "Urkanmani",
+    "Miti",
     "Sav",
-    "The Doodie Baby",
+    "Doodie Baby",
     "Timah"
    ],
    "genres": [
@@ -1679,8 +1043,8 @@
    "area": "Brooklyn",
    "start": "2026-12-05T22:30:00-05:00",
    "source": "eventbrite",
-   "price": "$25",
-   "priceMin": 25,
+   "price": "$29.98",
+   "priceMin": 29.98,
    "url": "https://www.eventbrite.com/e/dost-elsewhere-takeover-tickets-2004484033704"
   },
   {
@@ -1691,9 +1055,10 @@
     "Traumer"
    ],
    "genres": [
-    "minimal techno"
+    "minimal",
+    "techno"
    ],
-   "venue": "Location TBA",
+   "venue": "Location TBA, Brooklyn",
    "area": "Brooklyn",
    "start": "2026-12-05T23:00:00-05:00",
    "source": "dice",
@@ -1745,23 +1110,6 @@
    "url": "https://ra.co/events/2588027"
   },
   {
-   "id": "shotgun-feedbk-with-tba",
-   "title": "Feedbk With Tba",
-   "lineup": "Adam X, Heather Heart",
-   "artists": [
-    "Adam X",
-    "Heather Heart"
-   ],
-   "genres": [],
-   "venue": "feedbk",
-   "area": "Brooklyn",
-   "start": "2026-12-06T19:00:00-05:00",
-   "source": "shotgun",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://shotgun.live/en/events/feedbk-with-tba"
-  },
-  {
    "id": "ra-2590730",
    "title": "MMF Society Open Decks",
    "lineup": "shirlz",
@@ -1798,6 +1146,20 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://dice.fm/event/6937kq-open-decks-w-steen-surfing-djs-producer-night-8th-dec-silo-brooklyn-brooklyn-tickets"
+  },
+  {
+   "id": "eventbrite-1997245933351",
+   "title": "Off The Record | Tuesday Sessions at PUBLIC Hotel",
+   "lineup": "",
+   "artists": [],
+   "genres": [],
+   "venue": "PUBLIC Hotel",
+   "area": "Manhattan",
+   "start": "2026-12-08T23:00:00-05:00",
+   "source": "eventbrite",
+   "price": "$33.85",
+   "priceMin": 33.85,
+   "url": "https://www.eventbrite.com/e/off-the-record-tuesday-sessions-at-public-hotel-tickets-1997245933351"
   },
   {
    "id": "dice-pgol7l",
@@ -1851,45 +1213,6 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2593015"
-  },
-  {
-   "id": "dice-x9vddk",
-   "title": "Chuwee B2B Dylan Payne All night long",
-   "lineup": "Chuwee, Dylan Payne",
-   "artists": [
-    "Chuwee",
-    "Dylan Payne"
-   ],
-   "genres": [
-    "techno",
-    "tribal"
-   ],
-   "venue": "Signal",
-   "area": "Brooklyn",
-   "start": "2026-12-10T22:00:00-05:00",
-   "source": "dice",
-   "price": "$22.66",
-   "priceMin": 22.66,
-   "url": "https://dice.fm/event/x9vddk-chuwee-b2b-dylan-payne-all-night-long-10th-dec-signal-new-york-city-tickets"
-  },
-  {
-   "id": "eventbrite-2003559656868",
-   "title": "Refuge Thursday: Cristoph, Michael Anthony",
-   "lineup": "Cristoph, Michael Anthony",
-   "artists": [
-    "Cristoph",
-    "Michael Anthony"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "Refuge",
-   "area": "Brooklyn",
-   "start": "2026-12-10T22:00:00-05:00",
-   "source": "eventbrite",
-   "price": "$25",
-   "priceMin": 25,
-   "url": "https://www.eventbrite.com/e/refuge-thursday-cristoph-michael-anthony-tickets-2003559656868"
   },
   {
    "id": "ra-2589898",
@@ -1950,33 +1273,6 @@
    "price": "$25",
    "priceMin": 25,
    "url": "https://ra.co/events/2544606"
-  },
-  {
-   "id": "dice-dlg22q",
-   "title": "Endzeit x Omen Wapta x Night & Day: Woody92 & Floid (Hybrid Live), Dustin Zahn, Hitam + more",
-   "lineup": "Woody92, Floid, Dustin Zahn, Hitam, Marco Maldarella, Kudeki",
-   "artists": [
-    "Woody92",
-    "Floid",
-    "Dustin Zahn",
-    "Hitam",
-    "Marco Maldarella",
-    "Kudeki",
-    "Torsion",
-    "Costanza",
-    "Emma Rak",
-    "Eden Aurelius"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "Signal",
-   "area": "Brooklyn",
-   "start": "2026-12-11T22:00:00-05:00",
-   "source": "dice",
-   "price": "$28.33",
-   "priceMin": 28.33,
-   "url": "https://dice.fm/event/dlg22q-endzeit-x-omen-wapta-x-night-day-woody92-floid-hybrid-live-dustin-zahn-hitam-more-11th-dec-signal-new-york-city-tickets"
   },
   {
    "id": "dice-mxwbwk",
@@ -2122,6 +1418,256 @@
    "price": "",
    "priceMin": null,
    "url": "https://ra.co/events/2593355"
+  },
+  {
+   "id": "ra-2595716",
+   "title": "SVMMON: Dark Dance Night",
+   "lineup": "Joe Hart (US), Mark Cage, Jamie K",
+   "artists": [
+    "Joe Hart (US)",
+    "Mark Cage",
+    "Jamie K"
+   ],
+   "genres": [
+    "ebm",
+    "industrial"
+   ],
+   "venue": "Talon Bar",
+   "area": "Brooklyn",
+   "start": "2026-12-11T22:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2595716"
+  },
+  {
+   "id": "shotgun-night-day-janina-peachlyfe-yazzus-julia-govor-more-3",
+   "title": "Endzeit X Omen Wapta X Night & Day: Woody92 & Floid + More",
+   "lineup": "Woody92, Floid, Dustin Zahn, Hitam, Marco Maldarella, Kudeki",
+   "artists": [
+    "Woody92",
+    "Floid",
+    "Dustin Zahn",
+    "Hitam",
+    "Marco Maldarella",
+    "Kudeki",
+    "Torsion",
+    "Costanza",
+    "Emma Rak",
+    "Eden Aurelius"
+   ],
+   "genres": [],
+   "venue": "Signal",
+   "area": "Brooklyn",
+   "start": "2026-12-11T22:00:00-05:00",
+   "source": "shotgun",
+   "price": "$28.38",
+   "priceMin": 28.38,
+   "url": "https://shotgun.live/en/events/night-day-janina-peachlyfe-yazzus-julia-govor-more-3"
+  },
+  {
+   "id": "eventbrite-2002958858865",
+   "title": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800",
+   "lineup": "Only Fire, Reysha Rami, Angel Money, flirty800",
+   "artists": [
+    "Only Fire",
+    "Reysha Rami",
+    "Angel Money",
+    "flirty800"
+   ],
+   "genres": [
+    "electronic"
+   ],
+   "venue": "Elsewhere",
+   "area": "Brooklyn",
+   "start": "2026-12-11T22:30:00-05:00",
+   "source": "eventbrite",
+   "price": "$30.44",
+   "priceMin": 30.44,
+   "url": "https://www.eventbrite.com/e/only-fire-reysha-rami-live-angel-money-dj-set-flirty800-tickets-2002958858865"
+  },
+  {
+   "id": "dice-693982",
+   "title": "EJ The DJ",
+   "lineup": "EJ The DJ",
+   "artists": [
+    "EJ The DJ"
+   ],
+   "genres": [
+    "electro"
+   ],
+   "venue": "Somewhere Nowhere NYC",
+   "area": "Manhattan",
+   "start": "2026-12-11T23:00:00-05:00",
+   "source": "dice",
+   "price": "$39.84",
+   "priceMin": 39.84,
+   "url": "https://dice.fm/event/693982-ej-the-dj-11th-dec-somewhere-nowhere-nyc-new-york-tickets"
+  },
+  {
+   "id": "ra-2577934",
+   "title": "Synth Library NYC Celebrates 5 Years - A Benefit Fundraiser",
+   "lineup": "cry$cross, 8ULENTINA, Rage.inald, Heidi Sabertooth, DJ Haram, AceMo",
+   "artists": [
+    "cry$cross",
+    "8ULENTINA",
+    "Rage.inald",
+    "Heidi Sabertooth",
+    "DJ Haram",
+    "AceMo",
+    "Andi",
+    "Antenes"
+   ],
+   "genres": [
+    "electronica",
+    "techno"
+   ],
+   "venue": "Nowadays",
+   "area": "Queens",
+   "start": "2026-12-12T14:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2577934"
+  },
+  {
+   "id": "shotgun-feedbkxblack-market-with-taimur",
+   "title": "Feedbk X Black Market With Taimur",
+   "lineup": "Burchan, Taimur, Chris Sanabria, Rupert Wall",
+   "artists": [
+    "Burchan",
+    "Taimur",
+    "Chris Sanabria",
+    "Rupert Wall"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-12T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbkxblack-market-with-taimur"
+  },
+  {
+   "id": "ra-2589951",
+   "title": "KOLO",
+   "lineup": "Botlkap, Gail Force One, LEIA TERA, masha latte, SW\u00d8\u00d8SH",
+   "artists": [
+    "Botlkap",
+    "Gail Force One",
+    "LEIA TERA",
+    "masha latte",
+    "SW\u00d8\u00d8SH"
+   ],
+   "genres": [
+    "tech house",
+    "techno"
+   ],
+   "venue": "Honey's",
+   "area": "Brooklyn",
+   "start": "2026-12-12T21:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2589951"
+  },
+  {
+   "id": "ra-2571114",
+   "title": "Elevate: Kevin Saunderson, Eddie Fowlkes, Cosmo + The Hood Needs House",
+   "lineup": "Kevin Saunderson, Eddie Fowlkes, Cosmo (NY), SMURFOUDIRTY, cry$cross, Dantiez",
+   "artists": [
+    "Kevin Saunderson",
+    "Eddie Fowlkes",
+    "Cosmo (NY)",
+    "SMURFOUDIRTY",
+    "cry$cross",
+    "Dantiez",
+    "Kweku Saunderson",
+    "Jiggy Crack"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Paragon",
+   "area": "Brooklyn",
+   "start": "2026-12-12T21:30:00-05:00",
+   "source": "ra",
+   "price": "$30",
+   "priceMin": 30,
+   "url": "https://ra.co/events/2571114"
+  },
+  {
+   "id": "shotgun-maxime-d-b-clovis-b-2-b-matt-foley-hugo-martinez",
+   "title": "Mr. Ho & Luca Lozano, J.Richards",
+   "lineup": "Mr. Ho, Luca Lozano, J. Richards",
+   "artists": [
+    "Mr. Ho",
+    "Luca Lozano",
+    "J. Richards"
+   ],
+   "genres": [],
+   "venue": "Signal",
+   "area": "Brooklyn",
+   "start": "2026-12-12T22:00:00-05:00",
+   "source": "shotgun",
+   "price": "$28.38",
+   "priceMin": 28.38,
+   "url": "https://shotgun.live/en/events/maxime-d-b-clovis-b-2-b-matt-foley-hugo-martinez"
+  },
+  {
+   "id": "dice-8v3725",
+   "title": "Off The Record at PUBLIC Hotel",
+   "lineup": "Luchini, Ramonis, NDRS, Dylan, Jared, Low",
+   "artists": [
+    "Luchini",
+    "Ramonis",
+    "NDRS",
+    "Dylan",
+    "Jared",
+    "Low",
+    "Ostroff",
+    "Dres(MX)",
+    "Ari",
+    "Scopel"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "ArtSpace",
+   "area": "Manhattan",
+   "start": "2026-12-12T22:30:00-05:00",
+   "source": "dice",
+   "price": "$33.99",
+   "priceMin": 33.99,
+   "url": "https://dice.fm/event/8v3725-off-the-record-at-public-hotel-12th-dec-artspace-new-york-city-tickets"
+  },
+  {
+   "id": "ra-2588949",
+   "title": "Hybrid Identity: CHRONESTHESIA",
+   "lineup": "Preacher's Daughter, Sploofi, KYRUH, Matas, Furtive, threehz",
+   "artists": [
+    "Preacher's Daughter",
+    "Sploofi",
+    "KYRUH",
+    "Matas",
+    "Furtive",
+    "threehz"
+   ],
+   "genres": [
+    "electro",
+    "techno"
+   ],
+   "venue": "TBA - Bushwick",
+   "area": "Brooklyn",
+   "start": "2026-12-12T23:00:00-05:00",
+   "source": "ra",
+   "price": "$40",
+   "priceMin": 40,
+   "url": "https://ra.co/events/2588949"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T09:00:00-05:00",
+ "updatedAt": "2026-11-30T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -17906,6 +17906,985 @@
    ],
    "bio": "Lyon-based French DJ and producer (Lilou Chelal) and resident at Le Sucre and Rex Club, playing dark, tropical, percussive techno and releasing on Non Series, Semantica and Denovali.",
    "checkedAt": "2026-11-27"
+  },
+  "aj christou": {
+   "bio": "Manchester-born DJ and producer; crisp tech house with New York swing and percussive grooves; founder of Celesta Recordings and V House Sound",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "tech house",
+    "minimal",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/ajchristou/",
+    "soundcloud": "https://soundcloud.com/ajchristou",
+    "spotify": "https://open.spotify.com/artist/6dWcGqZzMm3mNuvc4yLVsj"
+   },
+   "name": "AJ Christou"
+  },
+  "derek": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {},
+   "name": "Derek"
+  },
+  "flair gambit": {
+   "bio": "House producer with releases on Trax Records, House Of Hustle, Vice Music Records and Collecting Dots",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "links": {},
+   "name": "Flair Gambit"
+  },
+  "gorj": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house"
+   ],
+   "links": {},
+   "name": "GorJ"
+  },
+  "james wyler": {
+   "bio": "Brooklyn-based DJ and producer; stripped-back minimal tech with Afro, Latin, funk and disco influences; releases on Solid Grooves Raw, Rawthentic and DPE",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "minimal tech",
+    "tech house",
+    "house"
+   ],
+   "links": {},
+   "name": "James Wyler"
+  },
+  "omri anghel": {
+   "bio": "NYC-based Israeli DJ and producer; releases on Jellybean, Eightball, Twisted, Whoop and Tommy Boy; also DJs weddings and events",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "dance"
+   ],
+   "links": {},
+   "name": "Omri Anghel"
+  },
+  "shahar": {
+   "bio": "Israeli-born NYC DJ and producer; groovy house, NY tribal and tech house; founder of the RISQU\u00c9 party and RISQU\u00c9 Records",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 8886
+   },
+   "genres": [
+    "house",
+    "tech house",
+    "tribal house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/ShaharOFC"
+   },
+   "name": "Shahar"
+  },
+  "belladonna": {
+   "bio": "German-born producer Nico Chiara's melodic techno project; breakout track 'WHERE I'M FROM' with Cassian and Script topped Beatport's Melodic House & Techno chart.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "melodic techno",
+    "indie dance",
+    "house"
+   ],
+   "links": {},
+   "name": "Belladonna"
+  },
+  "crush3d": {
+   "bio": "Melbourne-based producer blending techno, house and hip hop with 2000s trance influences; Boiler Room Melbourne 2024 alumnus with releases including 'Fantasy' and 'Brick!'.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "trance"
+   ],
+   "links": {},
+   "name": "CRUSH3d"
+  },
+  "eev frances": {
+   "bio": "Philadelphia electronic producer blending IDM, ambient, trance and UK garage; 2026 album 'i will hold You in my heart until I can hol d you in heaven'; played MoMA PS1 Warm Up 2026.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "idm",
+    "ambient",
+    "trance",
+    "uk garage"
+   ],
+   "links": {},
+   "name": "Eev Frances"
+  },
+  "honey bun": {
+   "bio": "Brooklyn-based DJ and Lot Radio and Nowadays resident; co-founder of the Soul Connection party; open-format sets spanning house, disco, funk and Detroit techno.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "disco",
+    "techno",
+    "funk"
+   ],
+   "links": {},
+   "name": "HONEY BUN"
+  },
+  "layla benitez": {
+   "bio": "New York-born, Miami-based DJ and producer; daughter of house pioneer Jellybean Benitez; melodic techno and indie dance with dark disco touches; DJ Mag 2022 Future Star; runs Sheep At Night.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "melodic techno",
+    "indie dance",
+    "dark disco"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/laylabenitez/"
+   },
+   "name": "Layla Benitez"
+  },
+  "sh4dows": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "trance",
+    "techno"
+   ],
+   "links": {},
+   "name": "sh4dows"
+  },
+  "bushwacka!": {
+   "bio": "London DJ and producer Matthew Benjamin; acid house and Rat Pack veteran, one half of Layo & Bushwacka!, Plank Records founder",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "tech house",
+    "house",
+    "breakbeat"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/bushwacka"
+   },
+   "name": "Bushwacka!"
+  },
+  "farooque bhai": {
+   "bio": "Bangladeshi-Canadian songwriter Issa Nibras Farooque; Bangla alt-pop project named for his late father, with SXSW London 2026 appearance",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "bangla alt-pop",
+    "electronic"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/farooquebhai"
+   },
+   "name": "Farooque Bhai"
+  },
+  "sasha": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "progressive house",
+    "techno"
+   ],
+   "links": {},
+   "name": "Sasha"
+  },
+  "floid": {
+   "bio": "Delft-based producer and digital sound artist on Omen Wapta, making live sets of intricate rhythms and immersive sound design; released Dookuzot with Woody92 in 2025.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "experimental",
+    "idm"
+   ],
+   "links": {},
+   "name": "Floid"
+  },
+  "mpeach": {
+   "bio": "Venezuelan-born, Brooklyn-based vocalist, producer and DJ blending dembow, changa tuki and Afro-Caribbean rhythms with bass-heavy electronic sound.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "dembow",
+    "latin club",
+    "electronic",
+    "bass"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/mpeach"
+   },
+   "name": "MPeach"
+  },
+  "nick le\u00f3n": {
+   "bio": "Miami producer and DJ blending reggaeton, dembow and electro into dystopian club music; released his debut album A Tropical Entropy on TraTraTrax in 2025.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "latin club",
+    "dembow",
+    "techno",
+    "electro"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/nicknoexit/",
+    "soundcloud": "https://soundcloud.com/nickleon",
+    "spotify": "https://open.spotify.com/artist/3qOGTt4eTeEkCn3efhAGu2"
+   },
+   "name": "Nick Le\u00f3n"
+  },
+  "verraco": {
+   "bio": "Medell\u00edn producer and DJ and TraTraTrax co-founder fusing techno, tribal rhythms, IDM and dembow-bass; his 2025 EP Basic Maneuvers came out on XL Recordings.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "dembow",
+    "tribal",
+    "idm"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/verraco_/",
+    "soundcloud": "https://soundcloud.com/verraco",
+    "spotify": "https://open.spotify.com/artist/4GfEnw0dFSSzB9M65k0dA1"
+   },
+   "name": "Verraco"
+  },
+  "woody92": {
+   "bio": "Delft-based DJ, producer and visual artist who founded the Omen Wapta label in 2021, playing hypnotic techno and leftfield electronics.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "hypnotic techno",
+    "psychedelic",
+    "ambient",
+    "leftfield"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/woodyninetytwo"
+   },
+   "name": "Woody92"
+  },
+  "costanza": {
+   "bio": "Rome-born, Berlin-based DJ and vinyl selector from the Roman school of DJs, with a Monument podcast (MNMT 541) and a Reclaim Your City mix.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "ambient",
+    "house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/costanza_________/",
+    "soundcloud": "https://soundcloud.com/costanza-acernese"
+   },
+   "name": "Costanza"
+  },
+  "hitam": {
+   "bio": "Amsterdam-based DJ and producer, Eerste Communie resident and founder of the Rhiza Semar label; his 2026 EP 'Vesturgata Gaze' came out on Omen Wapta.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "hypnotic techno",
+    "ambient"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/hitam.ec",
+    "soundcloud": "https://soundcloud.com/hitam-electronix"
+   },
+   "name": "Hitam"
+  },
+  "kudeki": {
+   "bio": "San Francisco Bay Area DJ and producer, Endzeit co-founder and M\u00fcll resident, with releases on 3024, W133 Records and Delusional Records.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "acid",
+    "industrial",
+    "dub"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/_kudeki",
+    "soundcloud": "https://soundcloud.com/kudeki"
+   },
+   "name": "Kudeki"
+  },
+  "marco maldarella": {
+   "bio": "Bologna-based producer and designer releasing on Omen Wapta, including the albums 'Clinamen' and 'Silent Logic'; also one half of the duo MARMO.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "psychedelic techno",
+    "idm",
+    "experimental"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/marcomaldarella"
+   },
+   "name": "Marco Maldarella"
+  },
+  "torsion": {
+   "bio": "Belgian-Italian techno duo (Andrea Aicardi and Quentin Notte), formerly known as Sentient and co-founders of Endzeit, with releases on Semantica.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "hypnotic techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/sentientechno"
+   },
+   "name": "Torsion"
+  },
+  "antal": {
+   "bio": "Amsterdam DJ and co-founder of Rush Hour Records, digging and playing house, techno, disco and rare grooves worldwide since 1996.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno",
+    "disco",
+    "afro"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/antalheitlager/",
+    "soundcloud": "https://soundcloud.com/antalrushhour"
+   },
+   "name": "Antal"
+  },
+  "emma rak": {
+   "bio": "DJ playing at the experimental edges of contemporary techno, on the Dec 11 Endzeit x Omen Wapta x Night & Day bill at Signal.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Emma Rak"
+  },
+  "jon k": {
+   "bio": "Manchester-raised DJ and designer, former Hoya:Hoya and Eyes Down resident, now based in London and co-founder of the MAL label.",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 6059
+   },
+   "genres": [
+    "techno",
+    "electro",
+    "dub",
+    "breakbeat"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/jjjonnn_k/"
+   },
+   "name": "Jon K"
+  },
+  "justin shaffer": {
+   "bio": "New York-born, Berlin-based DJ whose sound draws on the Detroit-Berlin axis and the space where contemporary classical and electronic music meet.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {},
+   "name": "Justin Shaffer"
+  },
+  "raphael carrau": {
+   "bio": "Lisbon-based DJ and Cartulis resident who runs the Dancefloor Rituals and Element of Impact labels.",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 19449
+   },
+   "genres": [
+    "house",
+    "techno",
+    "minimal",
+    "electro"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/carrau/"
+   },
+   "name": "Raphael Carrau"
+  },
+  "dj fitness": {
+   "bio": "Miami-based Mexican DJ and producer Pablo Arrangoiz, who DJs as DJ Fitness and releases across aliases including El Gusano and Bauzer Vep.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno",
+    "dembow"
+   ],
+   "links": {},
+   "name": "DJ Fitness"
+  },
+  "girlcop": {
+   "bio": "Miami-based DJ playing the city's underground clubs including Floyd and The Boombox, and a regular on III Points festival lineups.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "electro",
+    "bass",
+    "techno"
+   ],
+   "links": {},
+   "name": "Girlcop"
+  },
+  "junior sanchez": {
+   "bio": "New York house DJ and producer active since the 1990s, with releases on Strictly Rhythm, Defected and Nervous, and founder of the Brobot and KULTUR labels.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/juniorsanchez",
+    "soundcloud": "https://soundcloud.com/juniorsanchez",
+    "spotify": "https://open.spotify.com/artist/31ZNfGVEEcI9CyicPVJQni"
+   },
+   "name": "Junior Sanchez"
+  },
+  "perna": {
+   "bio": "Miami-raised, Brooklyn-based DJ and one-third of Ladiez Drink Free, holding a residency at Bossa Nova Civic Club.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "tech house",
+    "electro",
+    "techno",
+    "drum and bass"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/perrnaa"
+   },
+   "name": "Perna"
+  },
+  "pressure point": {
+   "bio": "Miami DJ Akia Dorsainvil, founder of the Black queer Afro-Caribbean collective Masisi and Masisi Radio.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "club",
+    "dancehall",
+    "house",
+    "jungle"
+   ],
+   "links": {},
+   "name": "Pressure Point"
+  },
+  "angel money": {
+   "bio": "Brooklyn DJ and rapper whose debut EP Contractually Blonde mixes gabber, Chicago drill and electropop.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "gabber",
+    "drill",
+    "electropop"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/angelmoneymafia/",
+    "spotify": "https://open.spotify.com/artist/7IzNd00BysUavYFISV5Gw0"
+   },
+   "name": "Angel Money"
+  },
+  "dj healthy": {
+   "bio": "Yokohama-born, Brooklyn-based DJ and curator behind the PACIFIC MODE party series, bridging the New York and Tokyo underground scenes.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "bass"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/m_s.healthyyy/"
+   },
+   "name": "DJ Healthy"
+  },
+  "drupe jam": {
+   "bio": "Brooklyn DJ and member of the Ladiez Drink Free trio, playing electro, Detroit techno and Miami bass at clubs across New York.",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 1618
+   },
+   "genres": [
+    "electro",
+    "detroit techno",
+    "miami bass"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/drupejam/"
+   },
+   "name": "Drupe Jam"
+  },
+  "only fire": {
+   "bio": "Croatian-born, Berlin-based producer and DJ making club tracks with explicit lyrics delivered through a synthetic text-to-speech voice.",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 37201
+   },
+   "genres": [
+    "club",
+    "techno",
+    "hyperpop"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/onlyfire/"
+   },
+   "name": "Only Fire"
+  },
+  "reysha rami": {
+   "bio": "Minneapolis-born, LA-based artist making dance music she calls electronic sex music, blending house, electronic and alternative hip-hop.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "electronic",
+    "house",
+    "hyperpop"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reysharami/",
+    "tiktok": "https://www.tiktok.com/@reysharami"
+   },
+   "name": "Reysha Rami"
+  },
+  "botlkap": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Botlkap"
+  },
+  "chris sanabria": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Chris Sanabria"
+  },
+  "cosmo (ny)": {
+   "bio": "Brooklyn-based DJ born in Ohio; joyful sets spanning nostalgic hip-hop and R&B to high-powered house and acid; Tiki Disco and Glitterbox regular.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "acid"
+   ],
+   "links": {},
+   "name": "Cosmo (NY)"
+  },
+  "cry$cross": {
+   "bio": "Brooklyn-based DJ and visual artist; DJing since 2016, played h0l0 and Mood Ring, and delivered Discwoman's 100th mix.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "club"
+   ],
+   "links": {},
+   "name": "cry$cross"
+  },
+  "dantiez": {
+   "bio": "Detroit DJ and producer, son of techno pioneer Kevin Saunderson; releases on Defected, Toolroom and KMS, where he heads A&R; part of Inner City's 2020 comeback.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "tech house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/dantiezofficial/",
+    "spotify": "https://open.spotify.com/artist/7rymtwVS1IAIF9D4APLnOI"
+   },
+   "name": "Dantiez"
+  },
+  "dj haram": {
+   "bio": "Brooklyn-based DJ and producer (Zubeyda Muzeyyen); fuses Jersey club, Middle Eastern instrumentation and punk electronics; half of 700 Bliss with Moor Mother, debut album Beside Myself on Hyperdub in 2025.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "club",
+    "experimental",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/djharam/",
+    "soundcloud": "https://soundcloud.com/djharam"
+   },
+   "name": "DJ Haram"
+  },
+  "eddie fowlkes": {
+   "bio": "Detroit techno founding father and 'Techno Soul' originator; first singles on Metroplex in the 1980s, runs City Boy and Detroit Wax.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/eddie_fowlkes/",
+    "spotify": "https://open.spotify.com/artist/5s52J0wTa9B4YFG39iqXny"
+   },
+   "name": "Eddie Fowlkes"
+  },
+  "furtive": {
+   "bio": "Philadelphia-based DJ, producer and DIY organizer; dark techno grooves, downtempo and industrial; Tephra EP on Mild Fantasy.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "industrial",
+    "downtempo"
+   ],
+   "links": {},
+   "name": "Furtive"
+  },
+  "gail force one": {
+   "bio": "DC-based queer DJ in the Flower Factory collective; glittery house and unruly techno.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/gailforceone"
+   },
+   "name": "Gail Force One"
+  },
+  "heidi sabertooth": {
+   "bio": "NYC-based singer, multi-instrumentalist, DJ and producer; hardware-driven techno and acid since 2012; Lost Soul Enterprises resident, Lot Radio host and Synth Library NYC co-founder.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "acid",
+    "electro"
+   ],
+   "links": {},
+   "name": "Heidi Sabertooth"
+  },
+  "jiggy crack": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house"
+   ],
+   "links": {},
+   "name": "Jiggy Crack"
+  },
+  "kevin saunderson": {
+   "bio": "Detroit techno pioneer and one of the Belleville Three; Inner City's 'Big Fun' and 'Good Life'; runs KMS Records.",
+   "checkedAt": "2026-11-28",
+   "followers": {
+    "instagram": 380855
+   },
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/kevinsaunderson/",
+    "soundcloud": "https://soundcloud.com/kevinsaunderson"
+   },
+   "name": "Kevin Saunderson"
+  },
+  "kweku saunderson": {
+   "bio": "Brooklyn-born DJ and producer, nephew of Kevin Saunderson; releases on Defected, Armada and KMS; blends techno, house, funk and R&B.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "funk"
+   ],
+   "links": {
+    "spotify": "https://open.spotify.com/artist/6TLjcZpFzo4Sno68bY6MkZ"
+   },
+   "name": "Kweku Saunderson"
+  },
+  "leia tera": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "LEIA TERA"
+  },
+  "luca lozano": {
+   "bio": "British-born, Berlin-based DJ and producer; co-founder of Klasse Wrecks; sound rides between house, techno and trip hop with thuggish basslines.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "electro",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/lucalozano/"
+   },
+   "name": "Luca Lozano"
+  },
+  "masha latte": {
+   "bio": "Ukraine-born, Brooklyn-based DJ; hardgroove, techno and electro house; co-founder of KOLO NYC and QUEER PANIC!.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "hardgroove",
+    "electro"
+   ],
+   "links": {},
+   "name": "masha latte"
+  },
+  "mr. ho": {
+   "bio": "Hong Kong DJ, producer and record collector; co-founder of Klasse Wrecks with Luca Lozano; sets glide through house, electro, breaks and techno.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "electro",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/mrhodj/"
+   },
+   "name": "Mr. Ho"
+  },
+  "rage.inald": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Rage.inald"
+  },
+  "ranger trucco": {
+   "bio": "House producer and DJ known for infectious basslines and vocal hooks; releases on Night Bass, Toolroom and Space Yacht; Grace EP out November 2026.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "house",
+    "tech house",
+    "minimal"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/rangertrucco/",
+    "soundcloud": "https://soundcloud.com/ranger-trucco",
+    "spotify": "https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3"
+   },
+   "name": "Ranger Trucco"
+  },
+  "rupert wall": {
+   "bio": "Brooklyn-based DJ, producer and Selekt Sounds label owner; deep, hypnotic minimal and house built on modular synths; former TBA Brooklyn resident.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "minimal",
+    "house",
+    "techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/rupertwallmusic"
+   },
+   "name": "Rupert Wall"
+  },
+  "sploofi": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Sploofi"
+  },
+  "sw\u00f8\u00f8sh": {
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "SW\u00d8\u00d8SH"
+  },
+  "taimur": {
+   "bio": "NYC DJ and BlkMarket Membership co-founder since 2006; deep, vinyl-led techno and house sets; former Halcyon Records head buyer.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "minimal"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/taimur-agha"
+   },
+   "name": "Taimur"
+  },
+  "threehz": {
+   "bio": "NY-based DJ, Lot Radio resident and Hybrid Identity co-architect; cerebral loop techno and textural grooves.",
+   "checkedAt": "2026-11-28",
+   "followers": {},
+   "genres": [
+    "techno",
+    "hypnotic"
+   ],
+   "links": {},
+   "name": "threehz"
+  },
+  "&ily": {
+   "bio": "Philadelphia-based DJ and producer; soulful deep and jackin' tech house; releases on Nurvous Records as Mr. Falcon with Blueshift; hosts the monthly INFRARED party",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "deep house",
+    "tech house"
+   ],
+   "links": {
+    "soundcloud": "https://www.soundcloud.com/billhoover"
+   },
+   "name": "&ILY"
+  },
+  "ryan crosson": {
+   "bio": "Detroit-born, Brooklyn-based DJ and producer; Visionquest co-founder making house and techno shaped by minimal, funk and East African jazz influences.",
+   "checkedAt": "2026-11-29",
+   "followers": {
+    "instagram": 9263
+   },
+   "genres": [
+    "techno",
+    "house",
+    "minimal"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/ryancrosson/",
+    "soundcloud": "https://soundcloud.com/ryancrosson"
+   },
+   "name": "Ryan Crosson"
+  },
+  "sampol": {
+   "bio": "Barcelona-based DJ and founder of the Checkpoint art and music movement; resident at Les Enfants Brilliants, playing electro, techno, acid and house in long, journey-like sets.",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "electro",
+    "techno",
+    "acid",
+    "house"
+   ],
+   "name": "Sampol"
+  },
+  "dabittan": {
+   "bio": "New York-based DJ and producer born in France and raised in London; Afro house grooves blending global influences; released 'Miss Me' with BEHEMET on MoBlack Records in 2026.",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "afro house",
+    "melodic house"
+   ],
+   "name": "DABITTAN"
+  },
+  "laeticia de valer": {
+   "bio": "Brooklyn-based DJ, producer and singer-songwriter from England via London and Ibiza; drum-heavy sound drawing on afro-tech, organic house and tribal techno.",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "afro-tech",
+    "organic house",
+    "tribal techno",
+    "melodic techno"
+   ],
+   "name": "LAETICIA DE VALER"
+  },
+  "natalia bir": {
+   "bio": "New York DJ playing an organic blend of ethnic techno and melodic house; made her Burning Man debut with the Not Boring camp in 2024.",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "ethnic techno",
+    "melodic house",
+    "organic house"
+   ],
+   "name": "NATALIA BIR"
+  },
+  "ndrs": {
+   "bio": "Venezuelan DJ and producer raised in Miami and based in New York; minimal house and Latin-leaning tech with stripped-back grooves and percussive warmth",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "minimal house",
+    "tech house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/NDRS.wav",
+    "soundcloud": "https://soundcloud.com/andresleonmusic"
+   },
+   "name": "NDRS"
+  },
+  "ramonis": {
+   "bio": "Miami-based Brazilian DJ and producer; house, tech house and indie sounds built around deep grooves, layered melodies and crowd-driven energy",
+   "checkedAt": "2026-11-29",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "name": "RAMONIS"
+  },
+  "gian-paul": {
+   "name": "Gian-Paul",
+   "genres": [
+    "house",
+    "minimal",
+    "techno",
+    "tech house"
+   ],
+   "bio": "Brooklyn-born DJ and producer; house, minimal and techno; BKH Records founder with releases on Cache Life, UFeel and Swerve Digital",
+   "links": {
+    "instagram": "https://www.instagram.com/gianpaulbk/",
+    "soundcloud": "https://soundcloud.com/gian_paul"
+   },
+   "checkedAt": "2026-11-30"
+  },
+  "dayna c": {
+   "name": "Dayna C",
+   "genres": [
+    "tech house",
+    "minimal"
+   ],
+   "bio": "Brooklyn-based DJ; rolling tech-house and percussive minimal grooves; deep-house release with Gian-Paul on Dave Turk's CLOOFORILLUR",
+   "checkedAt": "2026-11-30"
+  },
+  "michael simpson": {
+   "name": "Michael Simpson",
+   "genres": [
+    "house",
+    "electro"
+   ],
+   "bio": "New York DJ and Somewhere Nowhere regular who toured Tokyo, playing four nights at Zouk Tokyo",
+   "links": {
+    "instagram": "https://www.instagram.com/michaelgraysimpson/"
+   },
+   "checkedAt": "2026-11-30"
   }
  }
 }
