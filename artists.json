@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:00:00-05:00",
+ "updatedAt": "2026-12-01T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -18885,6 +18885,96 @@
     "instagram": "https://www.instagram.com/michaelgraysimpson/"
    },
    "checkedAt": "2026-11-30"
+  },
+  "chris waldt": {
+   "name": "Chris Waldt",
+   "genres": [
+    "electro",
+    "techno"
+   ],
+   "bio": "Hoboken-based electronic musician and DJ; co-founder of Brooklyn collective Astroturf NYC, with releases on mau5trap and Space Yacht",
+   "followers": {
+    "spotify": 98
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/chriswaldt",
+    "soundcloud": "https://www.soundcloud.com/chriswaldt",
+    "spotify": "https://open.spotify.com/artist/0UG9W3kHDmRUX5f9fNZsTz"
+   },
+   "checkedAt": "2026-12-01"
+  },
+  "lauren valentine": {
+   "name": "Lauren Valentine",
+   "genres": [
+    "hardcore",
+    "hardstyle"
+   ],
+   "bio": "American hardcore and hardstyle DJ who has played Basscon Wasteland and NYC's Hardcore Heaven",
+   "links": {
+    "instagram": "https://www.instagram.com/djlaurenx3valentine",
+    "soundcloud": "https://www.soundcloud.com/laurenx3valentine"
+   },
+   "checkedAt": "2026-12-01"
+  },
+  "relaxer": {
+   "name": "Relaxer",
+   "genres": [
+    "techno",
+    "microhouse",
+    "ambient"
+   ],
+   "bio": "New York producer and DJ Daniel Martin-McCormick, formerly Ital; Dripping co-founder with albums on Planet Mu; resident at The Lot Radio and Mansions",
+   "links": {
+    "instagram": "https://www.instagram.com/relaxerrelaxer",
+    "soundcloud": "https://www.soundcloud.com/relaxerelaxer"
+   },
+   "checkedAt": "2026-12-01"
+  },
+  "peregrine (us)": {
+   "name": "Peregrine (US)",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "New York DJ and Hot Singles In Ur Area resident; regular at Jupiter Disco and Mood Ring",
+   "checkedAt": "2026-12-01"
+  },
+  "dj miss parker": {
+   "name": "DJ Miss Parker",
+   "genres": [
+    "house",
+    "trance",
+    "techno"
+   ],
+   "bio": "Brooklyn-based DJ and producer; vinyl selector steeped in '90s NYC club sounds, who released the 2026 EP 'NEW BITCH' with Cakes Da Killa",
+   "links": {
+    "instagram": "https://www.instagram.com/thebussycatdoll",
+    "soundcloud": "https://www.soundcloud.com/djmissparker"
+   },
+   "checkedAt": "2026-12-01"
+  },
+  "dj warning": {
+   "name": "Dj Warning",
+   "genres": [
+    "techno",
+    "house",
+    "trance"
+   ],
+   "bio": "Los Angeles-based DJ in the Gyration Station orbit; bongo-driven techno, bouncy house and sensual trance",
+   "links": {
+    "instagram": "https://www.instagram.com/djwaarning",
+    "soundcloud": "https://www.soundcloud.com/waaarning"
+   },
+   "checkedAt": "2026-12-01"
+  },
+  "siete": {
+   "name": "SIETE",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "New York DJ playing house and techno; booked at Club Rawhide",
+   "checkedAt": "2026-12-01"
   }
  }
 }

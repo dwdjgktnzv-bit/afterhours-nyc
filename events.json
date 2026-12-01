@@ -1,27 +1,6 @@
 {
- "updatedAt": "2026-11-30T09:00:00-05:00",
+ "updatedAt": "2026-12-01T09:00:00-05:00",
  "events": [
-  {
-   "id": "dice-bvlabg",
-   "title": "Open Decks w/ Steen & Life After Trance",
-   "lineup": "Steen, Life After Trance",
-   "artists": [
-    "Steen",
-    "Life After Trance"
-   ],
-   "genres": [
-    "acid",
-    "industrial",
-    "techno"
-   ],
-   "venue": "SILO Brooklyn",
-   "area": "Brooklyn",
-   "start": "2026-11-30T19:00:00-05:00",
-   "source": "dice",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://dice.fm/event/bvlabg-open-decks-w-steen-life-after-trance-30th-nov-silo-brooklyn-brooklyn-tickets"
-  },
   {
    "id": "dice-ekg5oy",
    "title": "Open Decks w/ Steen & Cl\u00fcbsession x Nuisance",
@@ -44,10 +23,30 @@
    "url": "https://dice.fm/event/ekg5oy-open-decks-w-steen-clbsession-x-nuisance-1st-dec-silo-brooklyn-brooklyn-tickets"
   },
   {
-   "id": "ra-2585498",
-   "title": "The Hardest Techno 5",
-   "lineup": "Vyper",
+   "id": "ra-2597566",
+   "title": "Happy Hour with Chris Waldt and DMA",
+   "lineup": "Chris Waldt",
    "artists": [
+    "Chris Waldt"
+   ],
+   "genres": [
+    "electro",
+    "techno"
+   ],
+   "venue": "Bossa Nova Civic Club",
+   "area": "Brooklyn",
+   "start": "2026-12-01T19:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2597566"
+  },
+  {
+   "id": "ra-2585498",
+   "title": "HARDSTYLE NIGHT",
+   "lineup": "Lauren Valentine, Vyper",
+   "artists": [
+    "Lauren Valentine",
     "Vyper"
    ],
    "genres": [
@@ -217,9 +216,11 @@
   },
   {
    "id": "ra-2589833",
-   "title": "CODED Thursdays 11.26.26",
-   "lineup": "",
-   "artists": [],
+   "title": "CODED Thursdays 11.26.26 w/ Giovannii, Jooosh",
+   "lineup": "Giovannii",
+   "artists": [
+    "Giovannii"
+   ],
    "genres": [
     "house",
     "techno"
@@ -248,6 +249,27 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2593014"
+  },
+  {
+   "id": "ra-2597617",
+   "title": "Relaxer (live), Eden Aurelius & Peregrine",
+   "lineup": "Relaxer, Eden Aurelius, Peregrine (US)",
+   "artists": [
+    "Relaxer",
+    "Eden Aurelius",
+    "Peregrine (US)"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Mansions",
+   "area": "Queens",
+   "start": "2026-12-03T21:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2597617"
   },
   {
    "id": "dice-qnxbv9",
@@ -370,6 +392,27 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2593447"
+  },
+  {
+   "id": "ra-2597539",
+   "title": "Club Rawhide FRIDAY NIGHT 12.04.26 with Miss Parker, Dj Warning, SIETE",
+   "lineup": "DJ Miss Parker, Dj Warning, SIETE",
+   "artists": [
+    "DJ Miss Parker",
+    "Dj Warning",
+    "SIETE"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Club Rawhide",
+   "area": "Manhattan",
+   "start": "2026-12-04T21:00:00-05:00",
+   "source": "ra",
+   "price": "$30",
+   "priceMin": 30,
+   "url": "https://ra.co/events/2597539"
   },
   {
    "id": "dice-2wayeo",
@@ -514,6 +557,25 @@
    "url": "https://ra.co/events/2590855"
   },
   {
+   "id": "ra-2597664",
+   "title": "Into:Haven - Sounds So Sweet Addition",
+   "lineup": "Freaky Frank",
+   "artists": [
+    "Freaky Frank"
+   ],
+   "genres": [
+    "breakbeat",
+    "minimal"
+   ],
+   "venue": "Haven Lounge",
+   "area": "Brooklyn",
+   "start": "2026-12-04T22:00:00-05:00",
+   "source": "ra",
+   "price": "$10",
+   "priceMin": 10,
+   "url": "https://ra.co/events/2597664"
+  },
+  {
    "id": "shotgun-heathermax-genesis-evangelion",
    "title": "Heathermax Genesis: Evangelion",
    "lineup": "Heathermax, Guai Er, Skadi, Maxim, Ohm",
@@ -525,8 +587,6 @@
     "Ohm"
    ],
    "genres": [
-    "bass",
-    "eurodance",
     "techno"
    ],
    "venue": "Secret location",
@@ -548,7 +608,9 @@
     "Kurilo",
     "Mariposa"
    ],
-   "genres": [],
+   "genres": [
+    "techno"
+   ],
    "venue": "Signal",
    "area": "Brooklyn",
    "start": "2026-12-04T22:00:00-05:00",
@@ -704,14 +766,32 @@
    "url": "https://ra.co/events/2593380"
   },
   {
+   "id": "ra-2597473",
+   "title": "she.they.dj",
+   "lineup": "silkweb",
+   "artists": [
+    "silkweb"
+   ],
+   "genres": [
+    "club",
+    "techno"
+   ],
+   "venue": "Mood Ring",
+   "area": "Brooklyn",
+   "start": "2026-12-05T19:00:00-05:00",
+   "source": "ra",
+   "price": "",
+   "priceMin": null,
+   "url": "https://ra.co/events/2597473"
+  },
+  {
    "id": "shotgun-archivio-records-bushwacka-storm-dat-1994-lp-release",
-   "title": "Archivio Records: Bushwacka - \u2018Storm Dat (1994)\u2019 Release",
-   "lineup": "Daniel Dutts, Bushwacka!, Sasha, La Vega",
+   "title": "Archivio Records: Bushwacka - 'Storm Dat (1994)' Release",
+   "lineup": "Daniel Dutts, Bushwacka!, Sasha",
    "artists": [
     "Daniel Dutts",
     "Bushwacka!",
-    "Sasha",
-    "La Vega"
+    "Sasha"
    ],
    "genres": [
     "minimal techno"
@@ -788,27 +868,14 @@
    "url": "https://ra.co/events/2573495"
   },
   {
-   "id": "ra-2589836",
-   "title": "Club Rawhide FRIDAY NIGHT 12.05.26",
-   "lineup": "",
-   "artists": [],
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "venue": "Club Rawhide",
-   "area": "Manhattan",
-   "start": "2026-12-05T21:00:00-05:00",
-   "source": "ra",
-   "price": "$30",
-   "priceMin": 30,
-   "url": "https://ra.co/events/2589836"
-  },
-  {
    "id": "ra-2589846",
-   "title": "Club Rawhide SATURDAY NIGHT 12.05.26",
-   "lineup": "",
-   "artists": [],
+   "title": "Club Rawhide SATURDAY NIGHT 12.05.26 w/ Will Automagic, ALEXIS DE LA ROSA, DJ Shiver",
+   "lineup": "Will Automagic, ALEXIS DE LA ROSA, DJ Shiver (2)",
+   "artists": [
+    "Will Automagic",
+    "ALEXIS DE LA ROSA",
+    "DJ Shiver (2)"
+   ],
    "genres": [
     "house",
     "techno"
@@ -846,20 +913,24 @@
    "url": "https://ra.co/events/2581881"
   },
   {
-   "id": "dice-g7ob35",
-   "title": "Party For Palestine",
-   "lineup": "",
-   "artists": [],
+   "id": "eventbrite-2003559518454",
+   "title": "Refuge Saturday: Stacey Pullen, Isaac Carter, Jacky Sommer & Surprise Guest",
+   "lineup": "Stacey Pullen, Isaac Carter, Jacky Sommer",
+   "artists": [
+    "Stacey Pullen",
+    "Isaac Carter",
+    "Jacky Sommer"
+   ],
    "genres": [
     "techno"
    ],
-   "venue": "Happyfun Hideaway",
+   "venue": "Refuge",
    "area": "Brooklyn",
    "start": "2026-12-05T22:00:00-05:00",
-   "source": "dice",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://dice.fm/event/g7ob35-party-for-palestine-5th-dec-happyfun-hideaway-new-york-city-tickets"
+   "source": "eventbrite",
+   "price": "$25",
+   "priceMin": 25,
+   "url": "https://www.eventbrite.com/e/refuge-saturday-stacey-pullen-isaac-carter-jacky-sommer-surprise-guest-tickets-2003559518454"
   },
   {
    "id": "ra-2384560",
@@ -963,7 +1034,10 @@
     "Clovis",
     "Matt Foley"
    ],
-   "genres": [],
+   "genres": [
+    "electro",
+    "techno"
+   ],
    "venue": "Signal",
    "area": "Brooklyn",
    "start": "2026-12-05T22:00:00-05:00",
@@ -1062,8 +1136,8 @@
    "area": "Brooklyn",
    "start": "2026-12-05T23:00:00-05:00",
    "source": "dice",
-   "price": "$45.32",
-   "priceMin": 45.32,
+   "price": "$56.65",
+   "priceMin": 56.65,
    "url": "https://dice.fm/event/8v3wl5-golden-record-nyc-presents-traumer-all-night-long-5th-dec-location-tba-brooklyn-new-york-city-tickets"
   },
   {
@@ -1234,6 +1308,25 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2589898"
+  },
+  {
+   "id": "shotgun-hector-romero-robbie-lumpkin-2",
+   "title": "Chuwee B2b Dylan Payne All Night Long",
+   "lineup": "Chuwee, Dylan Payne",
+   "artists": [
+    "Chuwee",
+    "Dylan Payne"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "Signal",
+   "area": "Brooklyn",
+   "start": "2026-12-10T22:00:00-05:00",
+   "source": "shotgun",
+   "price": "$22.70",
+   "priceMin": 22.7,
+   "url": "https://shotgun.live/en/events/hector-romero-robbie-lumpkin-2"
   },
   {
    "id": "ra-2578650",
@@ -1441,6 +1534,25 @@
    "url": "https://ra.co/events/2595716"
   },
   {
+   "id": "ra-2597395",
+   "title": "Jubilee",
+   "lineup": "Jubilee",
+   "artists": [
+    "Jubilee"
+   ],
+   "genres": [
+    "acid",
+    "house"
+   ],
+   "venue": "Bar  Milagro",
+   "area": "Brooklyn",
+   "start": "2026-12-11T22:00:00-05:00",
+   "source": "ra",
+   "price": "$15",
+   "priceMin": 15,
+   "url": "https://ra.co/events/2597395"
+  },
+  {
    "id": "shotgun-night-day-janina-peachlyfe-yazzus-julia-govor-more-3",
    "title": "Endzeit X Omen Wapta X Night & Day: Woody92 & Floid + More",
    "lineup": "Woody92, Floid, Dustin Zahn, Hitam, Marco Maldarella, Kudeki",
@@ -1456,7 +1568,10 @@
     "Emma Rak",
     "Eden Aurelius"
    ],
-   "genres": [],
+   "genres": [
+    "dub techno",
+    "techno"
+   ],
    "venue": "Signal",
    "area": "Brooklyn",
    "start": "2026-12-11T22:00:00-05:00",
@@ -1485,24 +1600,6 @@
    "price": "$30.44",
    "priceMin": 30.44,
    "url": "https://www.eventbrite.com/e/only-fire-reysha-rami-live-angel-money-dj-set-flirty800-tickets-2002958858865"
-  },
-  {
-   "id": "dice-693982",
-   "title": "EJ The DJ",
-   "lineup": "EJ The DJ",
-   "artists": [
-    "EJ The DJ"
-   ],
-   "genres": [
-    "electro"
-   ],
-   "venue": "Somewhere Nowhere NYC",
-   "area": "Manhattan",
-   "start": "2026-12-11T23:00:00-05:00",
-   "source": "dice",
-   "price": "$39.84",
-   "priceMin": 39.84,
-   "url": "https://dice.fm/event/693982-ej-the-dj-11th-dec-somewhere-nowhere-nyc-new-york-tickets"
   },
   {
    "id": "ra-2577934",
@@ -1575,6 +1672,23 @@
    "url": "https://ra.co/events/2589951"
   },
   {
+   "id": "ra-2595722",
+   "title": "Rave Cafe Holiday Party",
+   "lineup": "",
+   "artists": [],
+   "genres": [
+    "experimental",
+    "techno"
+   ],
+   "venue": "Boyfriend co-op",
+   "area": "Brooklyn",
+   "start": "2026-12-12T21:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2595722"
+  },
+  {
    "id": "ra-2571114",
    "title": "Elevate: Kevin Saunderson, Eddie Fowlkes, Cosmo + The Hood Needs House",
    "lineup": "Kevin Saunderson, Eddie Fowlkes, Cosmo (NY), SMURFOUDIRTY, cry$cross, Dantiez",
@@ -1603,13 +1717,16 @@
   {
    "id": "shotgun-maxime-d-b-clovis-b-2-b-matt-foley-hugo-martinez",
    "title": "Mr. Ho & Luca Lozano, J.Richards",
-   "lineup": "Mr. Ho, Luca Lozano, J. Richards",
+   "lineup": "J. Richards, Mr. Ho, Luca Lozano",
    "artists": [
+    "J. Richards",
     "Mr. Ho",
-    "Luca Lozano",
-    "J. Richards"
+    "Luca Lozano"
    ],
-   "genres": [],
+   "genres": [
+    "acid",
+    "electro"
+   ],
    "venue": "Signal",
    "area": "Brooklyn",
    "start": "2026-12-12T22:00:00-05:00",
@@ -1668,6 +1785,25 @@
    "price": "$40",
    "priceMin": 40,
    "url": "https://ra.co/events/2588949"
+  },
+  {
+   "id": "dice-r3276w",
+   "title": "Open Decks w/ Steen & Sam Valle",
+   "lineup": "Steen, Sam Valle",
+   "artists": [
+    "Steen",
+    "Sam Valle"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "SILO Brooklyn",
+   "area": "Brooklyn",
+   "start": "2026-12-15T19:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/r3276w-open-decks-w-steen-sam-valle-15th-dec-silo-brooklyn-brooklyn-tickets"
   }
  ]
 }
