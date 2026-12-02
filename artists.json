@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:00:00-05:00",
+ "updatedAt": "2026-12-02T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -18975,6 +18975,157 @@
    ],
    "bio": "New York DJ playing house and techno; booked at Club Rawhide",
    "checkedAt": "2026-12-01"
+  },
+  "decibel flekx": {
+   "bio": "New York techno DJ and producer; released the Contact Point EP in 2017",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Decibel Flekx"
+  },
+  "dj soul slinger": {
+   "bio": "New York jungle pioneer; founder of Liquid Sky and Jungle Sky Records, and the first American drum & bass producer recognized by the UK jungle community",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "jungle",
+    "drum and bass"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/djsoulslinger"
+   },
+   "name": "DJ SOUL SLINGER"
+  },
+  "dj tjizza": {
+   "bio": "Amsterdam-rooted, Berlin-based DJ and producer; co-founder of the Mood Waves and Tanzform labels",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "house",
+    "minimal",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/djtjizza",
+    "soundcloud": "https://soundcloud.com/tj-wijffels"
+   },
+   "name": "Dj Tjizza"
+  },
+  "eric yaz": {
+   "bio": "Washington DC-based DJ affiliated with Crosstech Records",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/ericyaz"
+   },
+   "name": "Eric Yaz"
+  },
+  "gvansky": {
+   "bio": "Philadelphia and New York-based DJ with a progressive, minimalistic sound, playing clubs including Holo and TBA Brooklyn",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "minimal",
+    "progressive house"
+   ],
+   "links": {},
+   "name": "Gvansky"
+  },
+  "helly": {
+   "bio": "Amsterdam-based DJ in the SlapFunk circle, playing stripped-back house and minimal alongside DJ Tjizza",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "minimal",
+    "house"
+   ],
+   "links": {},
+   "name": "Helly"
+  },
+  "hexcode (2)": {
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Hexcode (2)"
+  },
+  "james bangura": {
+   "bio": "Washington DC-based DJ and producer; co-founder of Black Rave Culture, whose music spans house, techno and jungle",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house",
+    "jungle"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/jamesbangura"
+   },
+   "name": "James Bangura"
+  },
+  "kisseya": {
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Kisseya"
+  },
+  "lubelski": {
+   "bio": "Los Angeles native and Desert Hearts affiliate; percussive, eclectic house released on DIRTYBIRD and Desert Hearts Records",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/lubelski/",
+    "soundcloud": "https://soundcloud.com/lubelski",
+    "spotify": "https://open.spotify.com/artist/7EPi1KiQMnSB6cxmuGcEnS"
+   },
+   "name": "Lubelski"
+  },
+  "mtech": {
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "MTECH"
+  },
+  "okdunc": {
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "okDUNC"
+  },
+  "sassmouth": {
+   "bio": "Chicago-based DJ; Smart Bar resident and resident of San Francisco's As You Like It; co-founder of God Particle",
+   "checkedAt": "2026-12-02",
+   "followers": {},
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/sassmouth"
+   },
+   "name": "Sassmouth"
   }
  }
 }

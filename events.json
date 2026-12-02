@@ -1,86 +1,6 @@
 {
- "updatedAt": "2026-12-01T09:00:00-05:00",
+ "updatedAt": "2026-12-02T09:00:00-05:00",
  "events": [
-  {
-   "id": "dice-ekg5oy",
-   "title": "Open Decks w/ Steen & Cl\u00fcbsession x Nuisance",
-   "lineup": "Steen, Cl\u00fcbsession, Nuisance",
-   "artists": [
-    "Steen",
-    "Cl\u00fcbsession",
-    "Nuisance"
-   ],
-   "genres": [
-    "acid",
-    "techno"
-   ],
-   "venue": "SILO Brooklyn",
-   "area": "Brooklyn",
-   "start": "2026-12-01T19:00:00-05:00",
-   "source": "dice",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://dice.fm/event/ekg5oy-open-decks-w-steen-clbsession-x-nuisance-1st-dec-silo-brooklyn-brooklyn-tickets"
-  },
-  {
-   "id": "ra-2597566",
-   "title": "Happy Hour with Chris Waldt and DMA",
-   "lineup": "Chris Waldt",
-   "artists": [
-    "Chris Waldt"
-   ],
-   "genres": [
-    "electro",
-    "techno"
-   ],
-   "venue": "Bossa Nova Civic Club",
-   "area": "Brooklyn",
-   "start": "2026-12-01T19:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2597566"
-  },
-  {
-   "id": "ra-2585498",
-   "title": "HARDSTYLE NIGHT",
-   "lineup": "Lauren Valentine, Vyper",
-   "artists": [
-    "Lauren Valentine",
-    "Vyper"
-   ],
-   "genres": [
-    "hardcore",
-    "techno"
-   ],
-   "venue": "Bossa Nova Civic Club",
-   "area": "Brooklyn",
-   "start": "2026-12-01T22:00:00-05:00",
-   "source": "ra",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://ra.co/events/2585498"
-  },
-  {
-   "id": "dice-99en5d",
-   "title": "Off The Record - Tuesday Sessions at PUBLIC Hotel",
-   "lineup": "ARI, &ILY, ROCKO",
-   "artists": [
-    "ARI",
-    "&ILY",
-    "ROCKO"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "ArtSpace",
-   "area": "Manhattan",
-   "start": "2026-12-01T23:00:00-05:00",
-   "source": "dice",
-   "price": "$33.99",
-   "priceMin": 33.99,
-   "url": "https://dice.fm/event/99en5d-off-the-record-tuesday-sessions-at-public-hotel-1st-dec-artspace-new-york-city-tickets"
-  },
   {
    "id": "ra-2570006",
    "title": "The Neuroscience of Music, Drugs, and Brains in Sync",
@@ -156,6 +76,46 @@
    "url": "https://ra.co/events/2585354"
   },
   {
+   "id": "shotgun-feedbk-with-jeff-evans-and-gvansky",
+   "title": "Feedbk With Jeff Evans And Gvansky",
+   "lineup": "Jeff Evans, Gvansky",
+   "artists": [
+    "Jeff Evans",
+    "Gvansky"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-03T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-jeff-evans-and-gvansky"
+  },
+  {
+   "id": "dice-qnxbv9",
+   "title": "Lounge Sessions (Main Room Event, Free w/ RSVP)",
+   "lineup": "Anthony Romano, AROD, Lefti",
+   "artists": [
+    "Anthony Romano",
+    "AROD",
+    "Lefti"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "SILO Brooklyn",
+   "area": "Brooklyn",
+   "start": "2026-12-03T20:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/qnxbv9-lounge-sessions-main-room-event-free-w-rsvp-3rd-dec-silo-brooklyn-brooklyn-tickets"
+  },
+  {
    "id": "ra-2527663",
    "title": "Resonance: Oscil / Uttaraa / Alter / Qtea",
    "lineup": "Oscil, Uttaraa, alter.world, Qtea",
@@ -216,7 +176,7 @@
   },
   {
    "id": "ra-2589833",
-   "title": "CODED Thursdays 11.26.26 w/ Giovannii, Jooosh",
+   "title": "CODED Thursdays 12.03.26 w/ Giovannii, Jooosh",
    "lineup": "Giovannii",
    "artists": [
     "Giovannii"
@@ -272,26 +232,6 @@
    "url": "https://ra.co/events/2597617"
   },
   {
-   "id": "dice-qnxbv9",
-   "title": "Lounge Sessions (Main Room Event, Free w/ RSVP)",
-   "lineup": "Anthony Romano, AROD, Lefti",
-   "artists": [
-    "Anthony Romano",
-    "AROD",
-    "Lefti"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "SILO Brooklyn",
-   "area": "Brooklyn",
-   "start": "2026-12-03T22:00:00-05:00",
-   "source": "dice",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://dice.fm/event/qnxbv9-lounge-sessions-main-room-event-free-w-rsvp-3rd-dec-silo-brooklyn-brooklyn-tickets"
-  },
-  {
    "id": "ra-2582939",
    "title": "Synthicide with The Muses, Daisy O'Dell, Andi",
    "lineup": "Daisy O'Dell, Andi",
@@ -329,6 +269,26 @@
    "price": "$21.63",
    "priceMin": 21.63,
    "url": "https://dice.fm/event/x9vbra-facetime-victor-calderone-techno-set-eric-umble-3rd-dec-public-records-new-york-tickets"
+  },
+  {
+   "id": "shotgun-feedbk-with-james-bangura",
+   "title": "Feedbk With James Bangura, Manny",
+   "lineup": "James Bangura, CAMILLA",
+   "artists": [
+    "James Bangura",
+    "CAMILLA"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-04T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-james-bangura"
   },
   {
    "id": "ra-2587832",
@@ -450,8 +410,8 @@
    "area": "Brooklyn",
    "start": "2026-12-04T22:00:00-05:00",
    "source": "dice",
-   "price": "$68.96",
-   "priceMin": 68.96,
+   "price": "$53.05",
+   "priceMin": 53.05,
    "url": "https://dice.fm/event/ekgb2w-mrak-4th-dec-pacha-new-york-new-york-city-tickets"
   },
   {
@@ -574,6 +534,25 @@
    "price": "$10",
    "priceMin": 10,
    "url": "https://ra.co/events/2597664"
+  },
+  {
+   "id": "ra-2598766",
+   "title": "Mansions presents Suz.E and Woreq",
+   "lineup": "Woreq",
+   "artists": [
+    "Woreq"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Mansions",
+   "area": "Queens",
+   "start": "2026-12-04T22:00:00-05:00",
+   "source": "ra",
+   "price": "",
+   "priceMin": null,
+   "url": "https://ra.co/events/2598766"
   },
   {
    "id": "shotgun-heathermax-genesis-evangelion",
@@ -1023,6 +1002,25 @@
    "url": "https://ra.co/events/2584253"
   },
   {
+   "id": "ra-2598768",
+   "title": "Mansions presents Jubilee All Night Long",
+   "lineup": "Jubilee",
+   "artists": [
+    "Jubilee"
+   ],
+   "genres": [
+    "bass",
+    "techno"
+   ],
+   "venue": "Mansions",
+   "area": "Queens",
+   "start": "2026-12-05T22:00:00-05:00",
+   "source": "ra",
+   "price": "",
+   "priceMin": null,
+   "url": "https://ra.co/events/2598768"
+  },
+  {
    "id": "shotgun-galcher-lustwerk-live-ace-mo-lauren-flax-devoye-2",
    "title": "Oshana, Maxime Db, Hugo Martinez, Bella Mutino + More",
    "lineup": "Oshana, Maxime DB, Hugo Martinez, Bella Mutino, Clovis, Matt Foley",
@@ -1074,11 +1072,14 @@
   {
    "id": "dice-aab28q",
    "title": "STANK.BK",
-   "lineup": "Petrichor, Will Jack, Thee Aries",
+   "lineup": "Thee Aries, Petrichor, Will Jack, Cheeky Pete, Rhys, Spencer Adam",
    "artists": [
+    "Thee Aries",
     "Petrichor",
     "Will Jack",
-    "Thee Aries"
+    "Cheeky Pete",
+    "Rhys",
+    "Spencer Adam"
    ],
    "genres": [
     "techno"
@@ -1184,6 +1185,26 @@
    "url": "https://ra.co/events/2588027"
   },
   {
+   "id": "shotgun-feedbk-with-tba",
+   "title": "Feedbk With Tba",
+   "lineup": "Adam X, Heather Heart",
+   "artists": [
+    "Adam X",
+    "Heather Heart"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-06T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-tba"
+  },
+  {
    "id": "ra-2590730",
    "title": "MMF Society Open Decks",
    "lineup": "shirlz",
@@ -1236,6 +1257,25 @@
    "url": "https://www.eventbrite.com/e/off-the-record-tuesday-sessions-at-public-hotel-tickets-1997245933351"
   },
   {
+   "id": "ra-2598268",
+   "title": "Nunew Beat Happy Hour",
+   "lineup": "Sissies of Mercy",
+   "artists": [
+    "Sissies of Mercy"
+   ],
+   "genres": [
+    "acid",
+    "electro"
+   ],
+   "venue": "Bossa Nova Civic Club",
+   "area": "Brooklyn",
+   "start": "2026-12-09T07:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2598268"
+  },
+  {
    "id": "dice-pgol7l",
    "title": "Open Decks w/ Steen & SilkyBlack",
    "lineup": "Steen, SilkyBlack",
@@ -1272,6 +1312,26 @@
    "url": "https://ra.co/events/2589305"
   },
   {
+   "id": "shotgun-feedbk-with-mitrimar",
+   "title": "Feedbk With Mitrimar",
+   "lineup": "Mitrimar, Hugo",
+   "artists": [
+    "Mitrimar",
+    "Hugo"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-10T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-mitrimar"
+  },
+  {
    "id": "ra-2593015",
    "title": "Rendezvous Grooves Open Decks",
    "lineup": "",
@@ -1287,6 +1347,26 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2593015"
+  },
+  {
+   "id": "ra-2598714",
+   "title": "CODED Thursdays 12.10.26 w/ Ryan Farr, Ben Wagner",
+   "lineup": "Ryan Farr, Ben Wagner",
+   "artists": [
+    "Ryan Farr",
+    "Ben Wagner"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Club Rawhide",
+   "area": "Manhattan",
+   "start": "2026-12-10T21:00:00-05:00",
+   "source": "ra",
+   "price": "$20",
+   "priceMin": 20,
+   "url": "https://ra.co/events/2598714"
   },
   {
    "id": "ra-2589898",
@@ -1344,6 +1424,26 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2578650"
+  },
+  {
+   "id": "shotgun-feedbk-with-helly-and-dj-tjizza",
+   "title": "Feedbk With Helly And Dj Tjizza",
+   "lineup": "Helly, Dj Tjizza",
+   "artists": [
+    "Helly",
+    "Dj Tjizza"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-11T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-helly-and-dj-tjizza"
   },
   {
    "id": "ra-2544606",
@@ -1651,10 +1751,11 @@
   {
    "id": "ra-2589951",
    "title": "KOLO",
-   "lineup": "Botlkap, Gail Force One, LEIA TERA, masha latte, SW\u00d8\u00d8SH",
+   "lineup": "Botlkap, Gail Force One, Kisseya, LEIA TERA, masha latte, SW\u00d8\u00d8SH",
    "artists": [
     "Botlkap",
     "Gail Force One",
+    "Kisseya",
     "LEIA TERA",
     "masha latte",
     "SW\u00d8\u00d8SH"
@@ -1713,6 +1814,30 @@
    "price": "$30",
    "priceMin": 30,
    "url": "https://ra.co/events/2571114"
+  },
+  {
+   "id": "ra-2598616",
+   "title": "ATREVIDO/A: 98dots, jay york b2b Marco Neves, Dream, Arvin T, ZZZ",
+   "lineup": "98dots, jay york, Marco Neves, DREAMINSLOW, Arvin T, Zach Davis",
+   "artists": [
+    "98dots",
+    "jay york",
+    "Marco Neves",
+    "DREAMINSLOW",
+    "Arvin T",
+    "Zach Davis",
+    "Friedberg"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "Bossa Nova Civic Club",
+   "area": "Brooklyn",
+   "start": "2026-12-12T22:00:00-05:00",
+   "source": "ra",
+   "price": "$10",
+   "priceMin": 10,
+   "url": "https://ra.co/events/2598616"
   },
   {
    "id": "shotgun-maxime-d-b-clovis-b-2-b-matt-foley-hugo-martinez",
@@ -1787,6 +1912,48 @@
    "url": "https://ra.co/events/2588949"
   },
   {
+   "id": "shotgun-feedbk-with-sassmouth",
+   "title": "Feedbk With Sassmouth",
+   "lineup": "Sassmouth",
+   "artists": [
+    "Sassmouth"
+   ],
+   "genres": [
+    "minimal",
+    "techno"
+   ],
+   "venue": "feedbk",
+   "area": "Brooklyn",
+   "start": "2026-12-13T19:00:00-05:00",
+   "source": "shotgun",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://shotgun.live/en/events/feedbk-with-sassmouth"
+  },
+  {
+   "id": "ra-2598479",
+   "title": "Telemetry presents: TELEPORT",
+   "lineup": "Mario Polanco, Lubelski, okDUNC, Telesforo, Hexcode (2)",
+   "artists": [
+    "Mario Polanco",
+    "Lubelski",
+    "okDUNC",
+    "Telesforo",
+    "Hexcode (2)"
+   ],
+   "genres": [
+    "tech house",
+    "techno"
+   ],
+   "venue": "Bossa Nova Civic Club",
+   "area": "Brooklyn",
+   "start": "2026-12-14T19:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2598479"
+  },
+  {
    "id": "dice-r3276w",
    "title": "Open Decks w/ Steen & Sam Valle",
    "lineup": "Steen, Sam Valle",
@@ -1804,6 +1971,48 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://dice.fm/event/r3276w-open-decks-w-steen-sam-valle-15th-dec-silo-brooklyn-brooklyn-tickets"
+  },
+  {
+   "id": "dice-6937d8",
+   "title": "Open Decks w/ Steen & Worlds Collide",
+   "lineup": "Steen, Worlds Collide",
+   "artists": [
+    "Steen",
+    "Worlds Collide"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "SILO Brooklyn",
+   "area": "Brooklyn",
+   "start": "2026-12-16T19:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/6937d8-open-decks-w-steen-worlds-collide-16th-dec-silo-brooklyn-brooklyn-tickets"
+  },
+  {
+   "id": "ra-2570065",
+   "title": "Torture Chamber VOL 15 - DJ SOUL SLINGER, Eric Yaz (Washington DC), Decibel Flekx, MTECH",
+   "lineup": "DJ SOUL SLINGER, Eric Yaz, Decibel Flekx, MTECH, Destro187",
+   "artists": [
+    "DJ SOUL SLINGER",
+    "Eric Yaz",
+    "Decibel Flekx",
+    "MTECH",
+    "Destro187"
+   ],
+   "genres": [
+    "jungle",
+    "techno"
+   ],
+   "venue": "Bossa Nova Civic Club",
+   "area": "Brooklyn",
+   "start": "2026-12-16T21:00:00-05:00",
+   "source": "ra",
+   "price": "",
+   "priceMin": null,
+   "url": "https://ra.co/events/2570065"
   }
  ]
 }
