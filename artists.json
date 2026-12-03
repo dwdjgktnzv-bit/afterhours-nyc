@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:00:00-05:00",
+ "updatedAt": "2026-12-03T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -19126,6 +19126,103 @@
     "soundcloud": "https://soundcloud.com/sassmouth"
    },
    "name": "Sassmouth"
+  },
+  "aster.xdj": {
+   "checkedAt": "2026-12-03",
+   "name": "aster.xdj"
+  },
+  "bakke": {
+   "bio": "Colombian-American DJ Luis Baquero, known as Bakke, is a Club Space Miami resident and LinkMiamiRebels member who runs the Bak 2D Future party series and plays house and techno.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "house",
+    "techno",
+    "electro",
+    "progressive"
+   ],
+   "name": "Bakke"
+  },
+  "brookesteele": {
+   "bio": "Brooke Steele is a New York DJ in the queer electronic scene who played the Sidera Takeover at Jupiter Disco, Brooklyn, on June 28, 2026.",
+   "checkedAt": "2026-12-03",
+   "name": "brookesteele"
+  },
+  "day/dem": {
+   "bio": "Florida-born, New York-based DJ and producer DAY/DEM founded The Sapphic Party, helped revive Gainesville's underground scene, and plays acid house, dub techno, minimal and electro.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "acid house",
+    "dub techno",
+    "minimal",
+    "electro"
+   ],
+   "name": "DAY/DEM"
+  },
+  "halfpint": {
+   "bio": "Born Freddie Houser in NYC and raised between the US and UK, HalfPint is a London/Brighton DJ and producer who co-founded the Roundabout collective and played multiple CircoLoco dates at DC10 in 2025.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "name": "Halfpint"
+  },
+  "juno (ny)": {
+   "bio": "New York techno DJ playing sleek techno and acid cuts, billed at Paragon, Nowadays and Good Room alongside Detroit and NYC veterans.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "techno",
+    "acid"
+   ],
+   "name": "Juno"
+  },
+  "l b33": {
+   "checkedAt": "2026-12-03",
+   "name": "L B33"
+  },
+  "malcolmxl": {
+   "checkedAt": "2026-12-03",
+   "name": "malcolmxl"
+  },
+  "punkal0id": {
+   "bio": "NYC-based DJ Jasper Felix, a Brooklyn nightlife fixture who also works the door at Trans-Pecos, playing queer club nights including Body Hack and HRT.",
+   "checkedAt": "2026-12-03",
+   "followers": {
+    "instagram": 2827
+   },
+   "genres": [
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/punkal0id/"
+   },
+   "name": "PUNKAL0ID"
+  },
+  "pure immanence": {
+   "bio": "Brooklyn duo Kiddo Sincere and Nick Bazzano blending techno, ambient, house, trance and experimental sounds, known for their Bossa Nova Civic Club residency and ambient programming for UNTER.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "techno",
+    "ambient",
+    "house",
+    "trance"
+   ],
+   "name": "Pure Immanence"
+  },
+  "seed_simulator": {
+   "checkedAt": "2026-12-03",
+   "name": "seed_simulator"
+  },
+  "we1sman": {
+   "bio": "Detroit DJ playing ghettotech, footwork and jersey club with techno and house, a regular at TV Lounge, Charivari Detroit, Sanctuary and Motor City Pride.",
+   "checkedAt": "2026-12-03",
+   "genres": [
+    "ghettotech",
+    "footwork",
+    "jersey club",
+    "techno"
+   ],
+   "name": "we1sman"
   }
  }
 }

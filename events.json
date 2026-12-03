@@ -1,44 +1,6 @@
 {
- "updatedAt": "2026-12-02T09:00:00-05:00",
+ "updatedAt": "2026-12-03T09:00:00-05:00",
  "events": [
-  {
-   "id": "ra-2570006",
-   "title": "The Neuroscience of Music, Drugs, and Brains in Sync",
-   "lineup": "mxmax",
-   "artists": [
-    "mxmax"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "Ernest Records",
-   "area": "Brooklyn",
-   "start": "2026-12-02T19:00:00-05:00",
-   "source": "ra",
-   "price": "$22.66",
-   "priceMin": 22.66,
-   "url": "https://ra.co/events/2570006"
-  },
-  {
-   "id": "ra-2590447",
-   "title": "panatekk: Detroit Worldwide Legacy",
-   "lineup": "Saintclair, LaFHomme",
-   "artists": [
-    "Saintclair",
-    "LaFHomme"
-   ],
-   "genres": [
-    "afro tech",
-    "techno"
-   ],
-   "venue": "Bossa Nova Civic Club",
-   "area": "Brooklyn",
-   "start": "2026-12-02T22:00:00-05:00",
-   "source": "ra",
-   "price": "",
-   "priceMin": null,
-   "url": "https://ra.co/events/2590447"
-  },
   {
    "id": "ra-2593153",
    "title": "Record Release: How To Get Ahead In Advertising",
@@ -94,26 +56,6 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://shotgun.live/en/events/feedbk-with-jeff-evans-and-gvansky"
-  },
-  {
-   "id": "dice-qnxbv9",
-   "title": "Lounge Sessions (Main Room Event, Free w/ RSVP)",
-   "lineup": "Anthony Romano, AROD, Lefti",
-   "artists": [
-    "Anthony Romano",
-    "AROD",
-    "Lefti"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "SILO Brooklyn",
-   "area": "Brooklyn",
-   "start": "2026-12-03T20:00:00-05:00",
-   "source": "dice",
-   "price": "Free",
-   "priceMin": 0,
-   "url": "https://dice.fm/event/qnxbv9-lounge-sessions-main-room-event-free-w-rsvp-3rd-dec-silo-brooklyn-brooklyn-tickets"
   },
   {
    "id": "ra-2527663",
@@ -230,6 +172,26 @@
    "price": "Free",
    "priceMin": 0,
    "url": "https://ra.co/events/2597617"
+  },
+  {
+   "id": "dice-qnxbv9",
+   "title": "Lounge Sessions (Main Room Event, Free w/ RSVP)",
+   "lineup": "Anthony Romano, AROD, Lefti",
+   "artists": [
+    "Anthony Romano",
+    "AROD",
+    "Lefti"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "SILO Brooklyn",
+   "area": "Brooklyn",
+   "start": "2026-12-03T22:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/qnxbv9-lounge-sessions-main-room-event-free-w-rsvp-3rd-dec-silo-brooklyn-brooklyn-tickets"
   },
   {
    "id": "ra-2582939",
@@ -786,9 +748,8 @@
   {
    "id": "dice-eo9wpw",
    "title": "Liminal Collective: Kitty Flip",
-   "lineup": "ACIDMOM, Chillosophy, Sammy Legs, baby-g",
+   "lineup": "Chillosophy, Sammy Legs, baby-g",
    "artists": [
-    "ACIDMOM",
     "Chillosophy",
     "Sammy Legs",
     "baby-g"
@@ -890,6 +851,28 @@
    "price": "$25",
    "priceMin": 25,
    "url": "https://ra.co/events/2581881"
+  },
+  {
+   "id": "dice-g7ob35",
+   "title": "Party For Palestine",
+   "lineup": "aster.xdj, malcolmxl, brookesteele, L B33, seed_simulator",
+   "artists": [
+    "aster.xdj",
+    "malcolmxl",
+    "brookesteele",
+    "L B33",
+    "seed_simulator"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "Happyfun Hideaway",
+   "area": "Brooklyn",
+   "start": "2026-12-05T22:00:00-05:00",
+   "source": "dice",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://dice.fm/event/g7ob35-party-for-palestine-5th-dec-happyfun-hideaway-new-york-city-tickets"
   },
   {
    "id": "eventbrite-2003559518454",
@@ -1045,31 +1028,6 @@
    "url": "https://shotgun.live/en/events/galcher-lustwerk-live-ace-mo-lauren-flax-devoye-2"
   },
   {
-   "id": "dice-7835m9",
-   "title": "Off The Record At Public Hotel",
-   "lineup": "Chckmate, Sebastien Das, Hermina, Dabittan, Kran, Gabo",
-   "artists": [
-    "Chckmate",
-    "Sebastien Das",
-    "Hermina",
-    "Dabittan",
-    "Kran",
-    "Gabo",
-    "Laeticia De Valer",
-    "Natalia Bir"
-   ],
-   "genres": [
-    "techno"
-   ],
-   "venue": "ArtSpace",
-   "area": "Manhattan",
-   "start": "2026-12-05T22:30:00-05:00",
-   "source": "dice",
-   "price": "$33.99",
-   "priceMin": 33.99,
-   "url": "https://dice.fm/event/7835m9-off-the-record-at-public-hotel-5th-dec-artspace-new-york-city-tickets"
-  },
-  {
    "id": "dice-aab28q",
    "title": "STANK.BK",
    "lineup": "Thee Aries, Petrichor, Will Jack, Cheeky Pete, Rhys, Spencer Adam",
@@ -1091,6 +1049,29 @@
    "price": "$15",
    "priceMin": 15,
    "url": "https://dice.fm/event/aab28q-stankbk-5th-dec-cmon-everybody-new-york-tickets"
+  },
+  {
+   "id": "eventbrite-1997245885207",
+   "title": "Off The Record at PUBLIC Hotel",
+   "lineup": "Chckmate, Sebastien Das, Hermina, Dabittan, Kran, Gabo",
+   "artists": [
+    "Chckmate",
+    "Sebastien Das",
+    "Hermina",
+    "Dabittan",
+    "Kran",
+    "Gabo"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "ARTSPACE",
+   "area": "Manhattan",
+   "start": "2026-12-05T22:30:00-05:00",
+   "source": "eventbrite",
+   "price": "$33.85",
+   "priceMin": 33.85,
+   "url": "https://www.eventbrite.com/e/off-the-record-at-public-hotel-tickets-1997245885207"
   },
   {
    "id": "eventbrite-2004484033704",
@@ -1247,7 +1228,9 @@
    "title": "Off The Record | Tuesday Sessions at PUBLIC Hotel",
    "lineup": "",
    "artists": [],
-   "genres": [],
+   "genres": [
+    "techno"
+   ],
    "venue": "PUBLIC Hotel",
    "area": "Manhattan",
    "start": "2026-12-08T23:00:00-05:00",
@@ -1683,15 +1666,14 @@
   {
    "id": "eventbrite-2002958858865",
    "title": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800",
-   "lineup": "Only Fire, Reysha Rami, Angel Money, flirty800",
+   "lineup": "Reysha Rami, Angel Money, flirty800",
    "artists": [
-    "Only Fire",
     "Reysha Rami",
     "Angel Money",
     "flirty800"
    ],
    "genres": [
-    "electronic"
+    "techno"
    ],
    "venue": "Elsewhere",
    "area": "Brooklyn",
@@ -1700,6 +1682,27 @@
    "price": "$30.44",
    "priceMin": 30.44,
    "url": "https://www.eventbrite.com/e/only-fire-reysha-rami-live-angel-money-dj-set-flirty800-tickets-2002958858865"
+  },
+  {
+   "id": "ra-2599697",
+   "title": "Short King: Underground",
+   "lineup": "autogyro, IPOK, we1sman",
+   "artists": [
+    "autogyro",
+    "IPOK",
+    "we1sman"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Red Eye NY",
+   "area": "Manhattan",
+   "start": "2026-12-11T23:00:00-05:00",
+   "source": "ra",
+   "price": "$10",
+   "priceMin": 10,
+   "url": "https://ra.co/events/2599697"
   },
   {
    "id": "ra-2577934",
@@ -1814,6 +1817,27 @@
    "price": "$30",
    "priceMin": 30,
    "url": "https://ra.co/events/2571114"
+  },
+  {
+   "id": "eventbrite-2003559960777",
+   "title": "Refuge Saturday: Ranger Trucco, Dimatteo, Halfpint, Bakke, & more",
+   "lineup": "Ranger Trucco, Dimatteo, Halfpint, Bakke",
+   "artists": [
+    "Ranger Trucco",
+    "Dimatteo",
+    "Halfpint",
+    "Bakke"
+   ],
+   "genres": [
+    "techno"
+   ],
+   "venue": "Refuge",
+   "area": "Brooklyn",
+   "start": "2026-12-12T22:00:00-05:00",
+   "source": "eventbrite",
+   "price": "$25",
+   "priceMin": 25,
+   "url": "https://www.eventbrite.com/e/refuge-saturday-ranger-trucco-dimatteo-halfpint-bakke-more-tickets-2003559960777"
   },
   {
    "id": "ra-2598616",
@@ -1973,6 +1997,22 @@
    "url": "https://dice.fm/event/r3276w-open-decks-w-steen-sam-valle-15th-dec-silo-brooklyn-brooklyn-tickets"
   },
   {
+   "id": "eventbrite-1997246118906",
+   "title": "Off The Record | Tuesday Sessions at PUBLIC Hotel",
+   "lineup": "",
+   "artists": [],
+   "genres": [
+    "techno"
+   ],
+   "venue": "PUBLIC Hotel",
+   "area": "Manhattan",
+   "start": "2026-12-15T23:00:00-05:00",
+   "source": "eventbrite",
+   "price": "$33.85",
+   "priceMin": 33.85,
+   "url": "https://www.eventbrite.com/e/off-the-record-tuesday-sessions-at-public-hotel-tickets-1997246118906"
+  },
+  {
    "id": "dice-6937d8",
    "title": "Open Decks w/ Steen & Worlds Collide",
    "lineup": "Steen, Worlds Collide",
@@ -2013,6 +2053,131 @@
    "price": "",
    "priceMin": null,
    "url": "https://ra.co/events/2570065"
+  },
+  {
+   "id": "ra-2593017",
+   "title": "Rendezvous Grooves Open Decks",
+   "lineup": "",
+   "artists": [],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Idle Mind Tavern",
+   "area": "Brooklyn",
+   "start": "2026-12-17T21:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2593017"
+  },
+  {
+   "id": "ra-2598818",
+   "title": "CODED Thursdays 12.17.26",
+   "lineup": "",
+   "artists": [],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Club Rawhide",
+   "area": "Manhattan",
+   "start": "2026-12-17T21:00:00-05:00",
+   "source": "ra",
+   "price": "$20",
+   "priceMin": 20,
+   "url": "https://ra.co/events/2598818"
+  },
+  {
+   "id": "ra-2568725",
+   "title": "TUNNELWERK: RIVETHEAD SATURNALIA - ft Zvetschka & XSB-R",
+   "lineup": "XSB-R",
+   "artists": [
+    "XSB-R"
+   ],
+   "genres": [
+    "ebm",
+    "industrial"
+   ],
+   "venue": "Jade",
+   "area": "Brooklyn",
+   "start": "2026-12-17T22:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2568725"
+  },
+  {
+   "id": "ra-2593095",
+   "title": "orbit",
+   "lineup": "theoretic, Stonie Blue, Sevyn, DAY/DEM",
+   "artists": [
+    "theoretic",
+    "Stonie Blue",
+    "Sevyn",
+    "DAY/DEM"
+   ],
+   "genres": [
+    "deep house",
+    "techno"
+   ],
+   "venue": "Nightclub 101",
+   "area": "Manhattan",
+   "start": "2026-12-17T22:00:00-05:00",
+   "source": "ra",
+   "price": "Free",
+   "priceMin": 0,
+   "url": "https://ra.co/events/2593095"
+  },
+  {
+   "id": "ra-2597263",
+   "title": "Redirect: 15",
+   "lineup": "Pure Immanence, Friedberg, Zach Davis, PAPA (US), Devoye, Juno (NY)",
+   "artists": [
+    "Pure Immanence",
+    "Friedberg",
+    "Zach Davis",
+    "PAPA (US)",
+    "Devoye",
+    "Juno (NY)",
+    "serpentskirt",
+    "Constructible",
+    "HNDRNC",
+    "skoglund",
+    "Erik Braun"
+   ],
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "venue": "Good Room",
+   "area": "Brooklyn",
+   "start": "2026-12-17T22:00:00-05:00",
+   "source": "ra",
+   "price": "$15",
+   "priceMin": 15,
+   "url": "https://ra.co/events/2597263"
+  },
+  {
+   "id": "ra-2595689",
+   "title": "eianne esau's fuckinglovely no.9 '1 YEAR ANNIVERSARY'",
+   "lineup": "eianne esau, BLAIZE, PUNKAL0ID",
+   "artists": [
+    "eianne esau",
+    "BLAIZE",
+    "PUNKAL0ID"
+   ],
+   "genres": [
+    "bass",
+    "techno"
+   ],
+   "venue": "Trans-Pecos",
+   "area": "Queens",
+   "start": "2026-12-17T23:00:00-05:00",
+   "source": "ra",
+   "price": "$15",
+   "priceMin": 15,
+   "url": "https://ra.co/events/2595689"
   }
  ]
 }
