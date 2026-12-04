@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T09:00:00-05:00",
+ "updatedAt": "2026-12-04T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -19223,6 +19223,306 @@
     "techno"
    ],
    "name": "we1sman"
+  },
+  "omar ludwig": {
+   "name": "Omar Ludwig",
+   "genres": [
+    "minimal house"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "willy soul": {
+   "name": "Willy Soul",
+   "genres": [
+    "deep house",
+    "funk",
+    "broken beat"
+   ],
+   "bio": "Brooklyn-based DJ, MC and Funky Seshwa founder; deep house and funk-rooted sets drawing on jazz, hip-hop and psychedelic music",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/willysoul"
+   },
+   "checkedAt": "2026-12-04"
+  },
+  "zacky": {
+   "name": "Zacky",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "friday (de)": {
+   "name": "FridaY (DE)",
+   "genres": [
+    "electronic",
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "dj courtney k": {
+   "name": "DJ Courtney K",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "bio": "New York DJ and Women Crush Wednesdays resident, playing house and high-energy tech house",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "tha bois": {
+   "name": "Tha Bois",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "bodega bruja": {
+   "name": "Bodega Bruja",
+   "genres": [
+    "electro",
+    "funk",
+    "soul"
+   ],
+   "bio": "Brooklyn DJ and Lot Radio guest hosting listening sessions on soul, funk and electro-funk records",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "dj diamond life": {
+   "name": "DJ Diamond Life",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "mayon": {
+   "name": "Mayon",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "o.negative": {
+   "name": "O.negative",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "_bbyboi": {
+   "name": "_bbyboi",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "8 Ball Community DJ with shows on Rinse France and Refuge Worldwide",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "elina arbo": {
+   "name": "Elina Arbo",
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "bio": "Brooklyn-based artist and DJ merging electronic sound production with poetry, drawing on her Assyrian heritage",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "ethereal.mvp": {
+   "name": "Ethereal.MVP",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "bio": "8 Ball Radio DJ with a show on Bloop London Radio",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "cleopard2000": {
+   "name": "Cleopard2000",
+   "genres": [
+    "techno",
+    "trance",
+    "house"
+   ],
+   "bio": "Berlin-based DJ and producer playing techno, trance and house; collaborator on Tiesto's 'Hard To Be Around'",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "2hot2play": {
+   "name": "2HOT2PLAY",
+   "genres": [
+    "hard house",
+    "trance",
+    "techno"
+   ],
+   "bio": "Berlin-based duo fusing hard house, trance and techno into fast, high-impact sets",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "andr\u00e9s garcil": {
+   "name": "Andr\u00e9s Garcil",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "lee reynolds": {
+   "name": "Lee Reynolds",
+   "genres": [
+    "house",
+    "techno",
+    "acid"
+   ],
+   "bio": "Desert Hearts co-founder and Los Angeles DJ playing house, techno, acid and breaks",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/lee_reynolds"
+   },
+   "checkedAt": "2026-12-04"
+  },
+  "david scuba": {
+   "name": "David Scuba",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "New York-raised DJ and producer; Superfreq co-owner with Mr. C, playing dark psychedelic house and techno",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "j\u00f8": {
+   "name": "J\u00d8",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "a k": {
+   "name": "A K",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "stacey hotwaxx hale": {
+   "name": "Stacey Hotwaxx Hale",
+   "genres": [
+    "house",
+    "techno",
+    "funk"
+   ],
+   "bio": "Detroit's Godmother of House; first woman to play house on Detroit radio, blending house, techno, funk and hip-hop",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/hotwaxx"
+   },
+   "checkedAt": "2026-12-04"
+  },
+  "alci": {
+   "name": "Alci",
+   "genres": [
+    "minimal",
+    "house",
+    "techno"
+   ],
+   "bio": "Zurich-based DJ and producer of Turkish origin; funky house grooves and minimal techno, with releases on Apollonia and Cadenza",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "prichindel": {
+   "name": "Prichindel",
+   "genres": [
+    "minimal",
+    "microhouse",
+    "deep tech"
+   ],
+   "bio": "Romanian DJ and producer and Tonomat Records co-founder; a forerunner of the next generation of the Romanian minimal scene",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "miguel gallardo": {
+   "name": "Miguel Gallardo",
+   "genres": [
+    "house",
+    "minimal"
+   ],
+   "bio": "New York-based DJ, producer and curator behind the Tamed party series, shaping underground house and minimal",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "silent duality": {
+   "name": "Silent Duality",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "Atlanta-based DJ and producer with the Dimensions of Being collective",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/silentduality",
+    "instagram": "https://www.instagram.com/silentduality/"
+   },
+   "checkedAt": "2026-12-04"
+  },
+  "andy martin": {
+   "name": "Andy Martin",
+   "genres": [
+    "techno",
+    "dub techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-04"
+  },
+  "insolate": {
+   "name": "Insolate",
+   "genres": [
+    "techno"
+   ],
+   "bio": "Croatian techno DJ and producer from Osijek; Out Of Place label boss, DJing since 1997",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/insolate_official",
+    "instagram": "https://www.instagram.com/insolate_official"
+   },
+   "checkedAt": "2026-12-04"
   }
  }
 }
