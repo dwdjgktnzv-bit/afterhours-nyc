@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:00:00-05:00",
+ "updatedAt": "2026-12-05T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -19523,6 +19523,498 @@
     "instagram": "https://www.instagram.com/insolate_official"
    },
    "checkedAt": "2026-12-04"
+  },
+  "angelos": {
+   "name": "Angelos",
+   "genres": [
+    "afro house",
+    "deep house",
+    "melodic house"
+   ],
+   "bio": "Greek-born DJ and producer formerly known as DJ Angelo, rooted in Afro house and deep house, with releases on Ultra, Armada, Saved and Toolroom.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "gawdat": {
+   "name": "Gawdat",
+   "genres": [
+    "house",
+    "afro house",
+    "tech house"
+   ],
+   "bio": "Cairo-based DJ and producer duo of brothers Aly and Abdel Rahman Gawdat, blending 90s R&B, classic soul and jazzy basslines into house, and founders of the DancIN' label.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/gawdat.official"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "tim engelhardt": {
+   "name": "Tim Engelhardt",
+   "genres": [
+    "melodic techno",
+    "melodic house",
+    "deep house"
+   ],
+   "bio": "German producer and live performer from Cologne, a classically trained pianist who released his first record at 14 and records for Poker Flat and Stil vor Talent.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/timengelhrdt",
+    "soundcloud": "https://soundcloud.com/timengelhardt",
+    "spotify": "https://open.spotify.com/artist/74HdscE6G74tt01dbVZULE"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "dr. chai": {
+   "name": "Dr. Chaii",
+   "genres": [
+    "afro house",
+    "afrobeats"
+   ],
+   "bio": "Zimbabwe-born, US-based producer and Grammy-nominated songwriter making joyful Afro house, with pop credits for Dua Lipa, Camila Cabello and Sean Paul.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "eli fola": {
+   "name": "Eli Fola",
+   "genres": [
+    "afro house",
+    "techno",
+    "melodic techno",
+    "jazz"
+   ],
+   "bio": "Nigerian-American saxophonist, DJ and producer who created the live-hybrid style Yoruba Tech Soul and founded the Tech Afrique label in 2016.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/eli.fola",
+    "soundcloud": "https://soundcloud.com/eli-fola",
+    "spotify": "https://open.spotify.com/artist/5IcFG09FACrC6m7N1qa9o0"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "justin marchacos": {
+   "name": "Justin Marchacos",
+   "genres": [
+    "melodic house",
+    "melodic techno",
+    "house"
+   ],
+   "bio": "New York City composer, producer and performer with roots in film scoring who plays live sets of only his own productions, released on Cocoon and Cityfox.",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/justinmarchacosmusic"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "mtooray": {
+   "name": "Mtooray",
+   "genres": [
+    "bhangra",
+    "afro house",
+    "afrobeats",
+    "global bass"
+   ],
+   "bio": "Los Angeles-based Bhangra and Afrobeat DJ who co-runs the No Nazar party mixing Desi beats with Afrobeats and baile funk.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "sphynx": {
+   "name": "SPHYNX",
+   "genres": [
+    "afro house",
+    "tribal house",
+    "indie dance"
+   ],
+   "bio": "New York City DJ and producer trio of brothers Axay and Yash Thanki with childhood friend Naykay, blending Afro house, tribal house and indie dance.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "areublue": {
+   "name": "AREUBLUE",
+   "genres": [
+    "organic house",
+    "tribal house",
+    "downtempo",
+    "indie dance"
+   ],
+   "bio": "Electronic project of percussionist and producer Shyam Lalani blending traditional ethnic sounds with hypnotic electronic soundscapes, and a core member of Indo Warehouse.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "dj sharad": {
+   "name": "DJ Sharad",
+   "genres": [
+    "hip-hop",
+    "bhangra",
+    "bollywood",
+    "afro house"
+   ],
+   "bio": "New York-based DJ and founder of DJUSA, a member of the Heavy Hitters crew who has bridged Desi and hip-hop communities for two decades.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/djsharad"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "upside down": {
+   "name": "Upside Down",
+   "genres": [
+    "edm",
+    "hip-hop",
+    "r&b",
+    "world"
+   ],
+   "bio": "Canadian producer and DJ of Indian descent based in Los Angeles, fusing EDM, hip-hop and R&B with traditional Indian sounds and Bollywood hits.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "yochanan": {
+   "name": "Yochanan",
+   "genres": [
+    "minimal",
+    "techno",
+    "deep house"
+   ],
+   "bio": "New York-based DJ in the Nocturna crew; hypnotic minimalism and atmospheric textures with rolling low-end pressure, inspired by Romanian afterhours culture.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "ani be": {
+   "name": "Ani Be",
+   "genres": [
+    "minimal",
+    "deep house",
+    "techno"
+   ],
+   "bio": "New York-based DJ in the Nocturna crew; moody, stripped-back minimal, deep house and techno built around prominent basslines and hypnotic sounds.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "krystal swords": {
+   "name": "Krystal Swords",
+   "genres": [
+    "hard techno",
+    "metal"
+   ],
+   "bio": "Greater New York-area musician, composer and producer with a metal background who also DJs hard techno.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/krystalswords"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "ivan berko": {
+   "name": "Ivan Berko",
+   "genres": [
+    "balearic",
+    "techno",
+    "disco",
+    "house"
+   ],
+   "bio": "New York-based DJ and producer; founder of Sonic Dreams Recordings, weaving synthy, techy, proggy and Balearic sounds into late-night sets.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "dj assault": {
+   "name": "DJ Assault",
+   "genres": [
+    "ghettotech",
+    "techno",
+    "electro",
+    "house"
+   ],
+   "bio": "Detroit DJ and producer behind the ghettotech sound; co-founded Electrofunk Records in 1996 and runs the Jefferson Ave label.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/djassault1",
+    "soundcloud": "https://soundcloud.com/djassault"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "jialing": {
+   "name": "JIALING",
+   "genres": [
+    "baltimore club",
+    "breaks",
+    "techno",
+    "bass"
+   ],
+   "bio": "Baltimore-born, New York-based Taiwanese-American DJ and producer; classically trained cellist turned club producer, co-founder of the WOE label.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/jialing.bigj",
+    "soundcloud": "https://soundcloud.com/pbnstrawberryjam"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "gravedgr": {
+   "name": "GRAVEDGR",
+   "genres": [
+    "hard techno",
+    "hard dance",
+    "hardstyle"
+   ],
+   "bio": "Masked American producer who moved from hard trap into driving hard techno; former gravedigger whose debut album 6 FEET UNDER came out in 2020.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/gravedgrmusic",
+    "soundcloud": "https://soundcloud.com/gravedgrmusic",
+    "spotify": "https://open.spotify.com/artist/1kiZfWU37oS0pCOV7Os1Pj",
+    "tiktok": "https://www.tiktok.com/@gravedgrmusic"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "velasco": {
+   "name": "Velasco",
+   "genres": [
+    "house",
+    "techno",
+    "tech house"
+   ],
+   "bio": "NYC-born, Berlin-based DJ blending gritty house, tough-edged techno and European minimalism; regular at Hoppetosse and Club der Visionaere.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "yamour": {
+   "name": "Yamour",
+   "genres": [
+    "house",
+    "techno",
+    "minimal techno"
+   ],
+   "bio": "Berlin-born vinyl-only DJ and Blitz Club resident whose sets range across American house and techno with detours into electro, UK bass and disco; former Hard Wax staff.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/yamour_/"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "choukroun": {
+   "name": "Choukroun",
+   "genres": [
+    "house",
+    "deep house",
+    "minimal house"
+   ],
+   "bio": "Hong Kong-born, New York-based vinyl-only DJ playing deep, minimal and tech-y house; regular at Outer Heaven and UFeel loft parties.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "deathpact": {
+   "name": "DEATHPACT",
+   "genres": [
+    "dubstep",
+    "bass",
+    "midtempo"
+   ],
+   "bio": "Anonymous masked electronic project unveiled in 2018, making dark midtempo bass and dubstep wrapped in cryptic puzzles and immersive visuals; debut album FROM DARKNESS, COMES LIGHT.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/deathpact",
+    "soundcloud": "https://soundcloud.com/deathpact",
+    "tiktok": "https://www.tiktok.com/@deathpact"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "jiqui": {
+   "name": "Jiqui",
+   "genres": [
+    "dubstep",
+    "bass",
+    "ukg"
+   ],
+   "bio": "Vancouver-born, Texas-based producer Jordan Komarniski making bouncy, dark dubstep and 140, with releases on Disciple, Monstercat, Gud Vibrations and Jad\u016b Dala.",
+   "followers": {
+    "instagram": 28195
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/jiquiofficial"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "homesick": {
+   "name": "Homesick",
+   "genres": [
+    "drum and bass",
+    "jungle",
+    "footwork",
+    "bass"
+   ],
+   "bio": "Canadian bass producer and DJ releasing drum and bass, jungle and footwork on EXIT Records, Defrostatica and Shogun Audio, with a Boiler Room x Bass Coast appearance.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "rayn": {
+   "name": "Rayn",
+   "genres": [
+    "techno",
+    "industrial techno",
+    "bass"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "jay denham": {
+   "name": "Jay Denham",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "bio": "Kalamazoo-born second-wave Detroit techno producer and DJ; founder of Black Nation Records, known for funky, hard techno and three-deck sets.",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/djjaydenham/",
+    "soundcloud": "https://soundcloud.com/jaydenham"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "dj onetwo": {
+   "name": "DJ Onetwo",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "boy_c0ded": {
+   "name": "boy_c0ded",
+   "genres": [
+    "electro",
+    "footwork"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "esme2k": {
+   "name": "esme2k",
+   "genres": [
+    "electro",
+    "footwork"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "simone de kunovich": {
+   "name": "Simone de Kunovich",
+   "genres": [
+    "house",
+    "techno",
+    "electro"
+   ],
+   "bio": "Milan-based DJ, producer and digger; sound shifts between organic house, percussive techno and proto-house, and he runs the Ultimo Tango label.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "carista": {
+   "name": "CARISTA",
+   "genres": [
+    "house",
+    "techno",
+    "broken beat",
+    "disco"
+   ],
+   "bio": "Utrecht-based DJ, producer and NTS host; founder of the United Identities label and club night, with sets spanning house, disco, broken beat and techno.",
+   "followers": {
+    "instagram": 52340
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/__carista",
+    "spotify": "https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "autokinetic": {
+   "name": "Autokinetic",
+   "genres": [
+    "techno",
+    "hypnotic techno",
+    "acid"
+   ],
+   "bio": "Minneapolis-based Mike McClure performing hardware-only live techno; Intellephunk resident with releases on Mistress Recordings, Fixed Rhythms and Analog Records, which he co-manages.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "box populi": {
+   "name": "BOX POPULI",
+   "genres": [
+    "techno",
+    "live electronic"
+   ],
+   "bio": "Live performance project created by TSAIFAN bringing together New York electronic artists through techno, built around fully improvised longform sets coordinated through TSAIFAN's mixer.",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "hyun": {
+   "name": "Hyun",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-05"
+  },
+  "bookworms": {
+   "name": "Bookworms",
+   "genres": [
+    "techno",
+    "house",
+    "experimental"
+   ],
+   "bio": "Queens-based Nik Dawson performing live hardware sets of trippy, percussive house and techno; L.I.E.S. artist and Confused House cofounder, known for the track African Rhythms.",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/bookworms"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "chris cruse": {
+   "name": "Chris Cruse",
+   "genres": [
+    "house",
+    "techno",
+    "disco"
+   ],
+   "bio": "Berlin-based DJ and producer originally from Los Angeles; founder of queer party and label Spotlight and Club Toilet crew member, playing tough, soulful house, disco and chugging techno.",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/chriscruse",
+    "spotify": "https://open.spotify.com/artist/5Ka6PfnSJxJ2H4fmSCaY8B/"
+   },
+   "checkedAt": "2026-12-05"
+  },
+  "jason kendig": {
+   "name": "Jason Kendig",
+   "genres": [
+    "house",
+    "techno",
+    "disco",
+    "italo"
+   ],
+   "bio": "New York-based DJ and producer inspired by Detroit radio; Honey Soundsystem co-founder and former Smart Bar resident, blending classic Detroit grooves with house, techno, disco and Italo.",
+   "followers": {},
+   "links": {
+    "soundcloud": "https://soundcloud.com/kendig"
+   },
+   "checkedAt": "2026-12-05"
   }
  }
 }
