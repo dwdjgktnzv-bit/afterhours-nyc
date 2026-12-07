@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:00:00-05:00",
+ "updatedAt": "2026-12-07T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -20015,6 +20015,116 @@
     "soundcloud": "https://soundcloud.com/kendig"
    },
    "checkedAt": "2026-12-05"
+  },
+  "anagouti": {
+   "name": "anagouti",
+   "genres": [
+    "techno"
+   ],
+   "checkedAt": "2026-12-07"
+  },
+  "interpretive sound": {
+   "name": "Interpretive Sound",
+   "genres": [
+    "techno",
+    "downtempo"
+   ],
+   "bio": "Brooklyn-based DJ Geo Kowalow, half of the Body Art duo with Klipdagga; downtempo-leaning dance sets at Bossa Nova, Signal and H0L0",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/interpretivesound/"
+   },
+   "checkedAt": "2026-12-07"
+  },
+  "mano le tough": {
+   "name": "Mano Le Tough",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "Irish-born, Berlin-based DJ and producer Niall Mannion; melodic house and techno; Maeve label cofounder",
+   "followers": {
+    "instagram": 82800
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/manoletough/",
+    "soundcloud": "https://soundcloud.com/manoletough"
+   },
+   "checkedAt": "2026-12-07"
+  },
+  "somma": {
+   "name": "SOMMA",
+   "genres": [
+    "deep house",
+    "afro house",
+    "melodic techno"
+   ],
+   "bio": "Berlin-rooted DJ and producer; groovy deep house and afro house; LE YORA collective member with JEWELS and YUMA",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/somma_dj/"
+   },
+   "checkedAt": "2026-12-07"
+  },
+  "ede": {
+   "name": "Ede",
+   "genres": [
+    "melodic house",
+    "techno"
+   ],
+   "bio": "Berlin-based Turkish-German DJ and producer Eren Yazici; Innervisions and Watergate releases; Watergate resident; launched his RITIM label in 2026",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-07"
+  },
+  "claudio h": {
+   "name": "Claudio H",
+   "genres": [
+    "techno"
+   ],
+   "checkedAt": "2026-12-07"
+  },
+  "will taufield": {
+   "name": "Will Taufield",
+   "genres": [
+    "techno"
+   ],
+   "checkedAt": "2026-12-07"
+  },
+  "major gruv": {
+   "name": "Major Gruv",
+   "genres": [
+    "techno"
+   ],
+   "checkedAt": "2026-12-07"
+  },
+  "microfossil": {
+   "name": "microfossil",
+   "genres": [
+    "techno"
+   ],
+   "checkedAt": "2026-12-07"
+  },
+  "estro": {
+   "name": "estro",
+   "genres": [
+    "techno"
+   ],
+   "bio": "Brooklyn-based techno DJ heard at Bossa Nova Civic Club",
+   "checkedAt": "2026-12-07"
+  },
+  "destro 187": {
+   "name": "Destro 187",
+   "genres": [
+    "hard techno",
+    "hard electronic"
+   ],
+   "bio": "New York DJ Alex Shtaerman; hard techno and hard electronic; associated with Techno Parade and Hard Electronic",
+   "followers": {},
+   "links": {
+    "instagram": "https://instagram.com/destro187nyc"
+   },
+   "checkedAt": "2026-12-07"
   }
  }
 }
