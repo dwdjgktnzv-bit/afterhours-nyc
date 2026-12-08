@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:00:00-05:00",
+ "updatedAt": "2026-12-08T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -20125,6 +20125,176 @@
     "instagram": "https://instagram.com/destro187nyc"
    },
    "checkedAt": "2026-12-07"
+  },
+  "djeh": {
+   "name": "DJeh",
+   "genres": [
+    "uk garage",
+    "breaks",
+    "dubstep",
+    "jungle"
+   ],
+   "bio": "Brooklyn DJ inspired by Ben UFO, Madam X, Skream, Leon Vynehall and Nina Las Vegas; seamless genre blending across the UK dance music continuum of garage, breaks, dubstep and jungle",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "motion director": {
+   "name": "Motion Director",
+   "genres": [
+    "techno",
+    "industrial",
+    "ebm",
+    "electro"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "paulyd33": {
+   "name": "PAULYD33",
+   "genres": [
+    "techno",
+    "industrial",
+    "ebm",
+    "electro"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "zakariyah": {
+   "name": "zakariyah",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "Born in Hawai'i to South African and Chinese parents and raised outside New York City; resident DJ for the Standard Deviation collective who found belonging in Brooklyn's house and techno scene",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/zakariyah.musik",
+    "soundcloud": "https://soundcloud.com/zakariyahh"
+   },
+   "checkedAt": "2026-12-08"
+  },
+  "soir\u00e9": {
+   "name": "SOIR\u00c9",
+   "genres": [
+    "house",
+    "acid house",
+    "blog house",
+    "electroclash"
+   ],
+   "bio": "New York-born, Los Angeles-based producer and DJ; his debut EP 'for your entertainment' came out August 19 on ALT:Vision Records, nodding to 2000s blog house, acid house and electroclash",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "james axon": {
+   "name": "James Axon",
+   "genres": [
+    "house",
+    "techno",
+    "italo",
+    "electro"
+   ],
+   "bio": "Los Angeles-based DJ and founder of queer underground party Planet Love; classically trained musician and Dublab resident whose sets span house, techno, Italo, electro, disco and breaks",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "dd curry": {
+   "name": "DD Curry",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "London-based producer, DJ and co-founder of Brooklyn label Fortune Signal; former longtime Brooklyn underground fixture and Jupiter Disco resident",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "kmal": {
+   "name": "Kmal",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "bio": "Brooklyn-based DJ and partner in the Fortune Signal label; a veteran of New York City's underground scene",
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "jsn (nyc)": {
+   "name": "jsn (NYC)",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "mcr-t": {
+   "name": "MCR-T",
+   "genres": [
+    "ghetto-tech",
+    "miami bass",
+    "electro",
+    "techno"
+   ],
+   "bio": "Berlin-born DJ, producer, rapper and live performer; key figure in the Live From Earth collective, mixing ghetto-tech, Miami bass, electro and techno with his own vocals",
+   "followers": {},
+   "links": {
+    "instagram": "https://www.instagram.com/kolegajj/"
+   },
+   "checkedAt": "2026-12-08"
+  },
+  "body\u2606bag": {
+   "name": "BODY\u2606BAG",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "king (3)": {
+   "name": "KING (3)",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "moonbby": {
+   "name": "Moonbby",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "savion": {
+   "name": "Savion",
+   "genres": [
+    "tech house",
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
+  },
+  "ao2": {
+   "name": "AO2",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-08"
   }
  }
 }
