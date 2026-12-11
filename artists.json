@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:00:00-05:00",
+ "updatedAt": "2026-12-11T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -20295,6 +20295,475 @@
    "followers": {},
    "links": {},
    "checkedAt": "2026-12-08"
+  },
+  "adam munnings": {
+   "bio": "Tasmanian-born, Berlin-based DJ and filmmaker; co-founder of queer parties Lunchbox Candy and tracey; 90s house, breakbeat and bouncy techno",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "house",
+    "techno",
+    "breakbeat",
+    "trance"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/adammunnings",
+    "soundcloud": "https://soundcloud.com/adammunnings"
+   },
+   "name": "Adam Munnings"
+  },
+  "callosum": {
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "trance"
+   ],
+   "name": "Callosum"
+  },
+  "czar": {
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "trance"
+   ],
+   "name": "Czar"
+  },
+  "facets": {
+   "bio": "New York-based DJ via Belgrade and London; founder of Samo Records and the Italomatic party; dark synth, electro and italo selections",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "electro",
+    "ebm",
+    "acid",
+    "italo-disco"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/facets_music/",
+    "soundcloud": "https://soundcloud.com/facets-music"
+   },
+   "name": "Facets"
+  },
+  "jon k (mcr)": {
+   "bio": "Manchester stalwart DJ of 25+ years; host of NTS show Peking Spring; Mal Recordings co-founder; former Hoya:Hoya and Eyes Down resident",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "electro",
+    "acid",
+    "breakbeat",
+    "techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/jon_k_mcr"
+   },
+   "name": "Jon K (MCR)"
+  },
+  "readetruth": {
+   "bio": "New York techno pioneer DJing since 1990; Path Records founder and Crashbeat label boss; releases on Planet E, Sonic Groove and Strictly Rhythm",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "techno",
+    "acid",
+    "house",
+    "industrial"
+   ],
+   "name": "Readetruth"
+  },
+  "rico (jp)": {
+   "bio": "Osaka-born, New York-based DJ and producer; bass, UK garage, house and jungle rooted in hip-hop turntablism; MISHMASH founder; Boiler Room Osaka 2026 debut",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "bass",
+    "uk garage",
+    "house",
+    "jungle"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/dj_rico06",
+    "soundcloud": "https://soundcloud.com/ricomusic0624",
+    "spotify": "https://open.spotify.com/artist/0hyQMwyHsA4D5ywGSbyKUX"
+   },
+   "name": "DJ Rico"
+  },
+  "ari": {
+   "checkedAt": "2026-12-09",
+   "name": "ARI"
+  },
+  "beartrax": {
+   "bio": "Brooklyn-based DJ and producer and founder of the Melodize label; violin-led melodic house, techno and electro",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "melodic house",
+    "techno",
+    "electro"
+   ],
+   "links": {
+    "soundcloud": "https://www.soundcloud.com/beartrax-1"
+   },
+   "name": "Beartrax"
+  },
+  "dres (mx)": {
+   "bio": "Mexican producer of melodic house and techno; recent releases on Under the Hat Records and Variety Music",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "melodic house",
+    "techno"
+   ],
+   "name": "DRES (MX)"
+  },
+  "dylan": {
+   "checkedAt": "2026-12-09",
+   "name": "DYLAN"
+  },
+  "j.richards": {
+   "bio": "New York City-based selector and cofounder of Brooklyn club Signal; vinyl-focused sets spanning house, acid, electro and techno",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "house",
+    "acid",
+    "electro",
+    "techno"
+   ],
+   "name": "J.Richards"
+  },
+  "jared": {
+   "checkedAt": "2026-12-09",
+   "name": "JARED"
+  },
+  "low": {
+   "checkedAt": "2026-12-09",
+   "name": "LOW"
+  },
+  "ostroff": {
+   "checkedAt": "2026-12-09",
+   "name": "OSTROFF"
+  },
+  "scopel": {
+   "checkedAt": "2026-12-09",
+   "name": "SCOPEL"
+  },
+  "aimz": {
+   "checkedAt": "2026-12-09",
+   "name": "Aimz"
+  },
+  "bachtroy": {
+   "bio": "Detroit-born, Brooklyn-based DJ and producer blending Afro house and techno; former Los Angeles audio engineer who worked with Kanye West and Mac Miller",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "afro house",
+    "techno",
+    "melodic techno"
+   ],
+   "links": {
+    "spotify": "https://open.spotify.com/artist/7fsIiCpPYR5LcVxH81M04g"
+   },
+   "name": "Bachtroy"
+  },
+  "byron the aquarius": {
+   "bio": "Alabama-born keyboard player and producer of jazz-infected deep house; releases on Sound Signature, Apron and Eglo, and founder of the Talknoise label",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "deep house",
+    "house",
+    "jazz"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/byrontheaquarius/",
+    "spotify": "https://open.spotify.com/artist/0mzA5nMYXc5v00wuiaOckx"
+   },
+   "name": "Byron The Aquarius"
+  },
+  "d.hamilton": {
+   "checkedAt": "2026-12-09",
+   "name": "D.Hamilton"
+  },
+  "grant tyler": {
+   "bio": "New York DJ in the city's queer dance scene, fusing house deep cuts with anthems at House of Yes and with Burning Man's Future Turtles camp",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "house"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/granttyler"
+   },
+   "name": "Grant Tyler"
+  },
+  "jedai": {
+   "checkedAt": "2026-12-09",
+   "name": "Jedai"
+  },
+  "lil z\u00e9": {
+   "bio": "Oakland-born, New York-based DJ playing global club sounds from baile funk to diasporic rhythms at 130\u2013165 BPM on vinyl and CDJs; member of the sista sista crew",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "baile funk",
+    "club"
+   ],
+   "name": "Lil Z\u00e9"
+  },
+  "shyboi": {
+   "bio": "Jamaican-born, Brooklyn-based DJ, producer and visual artist; Discwoman and KUNQ member with a Nowadays residency and the Rave Down Babylon EP",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "techno",
+    "club",
+    "dancehall"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/yu_who/",
+    "soundcloud": "https://soundcloud.com/djshyboi"
+   },
+   "name": "Shyboi"
+  },
+  "wendy bkz": {
+   "bio": "Parisian DJ with a penchant for enticing melodies and bold kicks, playing minimal, house and techno across Europe and New York",
+   "checkedAt": "2026-12-09",
+   "genres": [
+    "minimal",
+    "house",
+    "techno"
+   ],
+   "name": "Wendy Bkz"
+  },
+  "hug": {
+   "bio": "NYC selector and feedbk regular; deep and ethereal strain of house and techno.",
+   "checkedAt": "2026-12-10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "name": "Hug"
+  },
+  "mp love": {
+   "checkedAt": "2026-12-10",
+   "genres": [
+    "house"
+   ],
+   "name": "MP Love"
+  },
+  "cruz ctrl": {
+   "bio": "New York DJ and producer and BUSH D\u00dcF deputy; house and techno drawing on his Latin roots, shaped by turntablism and formal music training.",
+   "checkedAt": "2026-12-10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {
+    "spotify": "https://open.spotify.com/artist/1jvkzBIkPDY2QJdHYafDsS"
+   },
+   "name": "Cruz Ctrl"
+  },
+  "diego rimbaud": {
+   "bio": "LA-based producer from Lima, Peru, formerly recording psychedelic rock as Dzasko; now makes electronic music, with releases on Sushi Muzik and IN/ROTATION.",
+   "checkedAt": "2026-12-10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/diegorimbaud/"
+   },
+   "name": "Diego Rimbaud"
+  },
+  "logan whit": {
+   "bio": "Austin-based DJ and Ryan McClure prot\u00e9g\u00e9; groove-driven house with appearances across Miami, Toronto and Mexico.",
+   "checkedAt": "2026-12-10",
+   "genres": [
+    "house"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/logan-whitmire-322615400"
+   },
+   "name": "Logan Whit"
+  },
+  "so-fi": {
+   "bio": "Paris-born, Berlin-based vinyl DJ and Superluminal and Discarded Gems resident; blends breaks, trance, house and techno into deep, dark, groovy sets.",
+   "checkedAt": "2026-12-10",
+   "followers": {
+    "instagram": 10700
+   },
+   "genres": [
+    "techno",
+    "house",
+    "electro"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/__so.fi____/",
+    "soundcloud": "https://soundcloud.com/so-fi-sound"
+   },
+   "name": "So-Fi"
+  },
+  "agent orange dj": {
+   "bio": "New York-born DJ and producer rooted in the city's 1990s rave scene; groovy, dark and hypnotic techno; Gotham Grooves label founder",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/agent_orange_dj",
+    "soundcloud": "https://soundcloud.com/agent-orange-nyc"
+   },
+   "name": "Agent Orange DJ"
+  },
+  "becka": {
+   "bio": "New York techno veteran and Gotham City Recordings founder; hard-hitting techno and tech-house honed over two decades of international gigs",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno",
+    "tech house",
+    "minimal"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/becka"
+   },
+   "name": "Becka"
+  },
+  "cylo carl": {
+   "bio": "Brooklyn-based DJ, producer and Sonore Music founder; deep, minimal and tech-driven grooves with a dark, groovy touch",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "minimal",
+    "deep house",
+    "tech house"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/cylocarl",
+    "spotify": "https://open.spotify.com/artist/0BM7QD4vIuhb2UpNzdVsdL"
+   },
+   "name": "Cylo Carl"
+  },
+  "dix-huit": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "darkwave",
+    "ebm",
+    "post-punk"
+   ],
+   "links": {},
+   "name": "DIX-HUIT"
+  },
+  "eric shans": {
+   "bio": "Brooklyn-based DJ and producer and 3Bridge Records creative director; melodic, dreamy deep house and techno with a gritty edge",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "deep house",
+    "melodic techno",
+    "techno"
+   ],
+   "links": {
+    "soundcloud": "https://soundcloud.com/eric-shans",
+    "spotify": "https://open.spotify.com/artist/5BJW2vCV1yDCHV1LTBHCdp"
+   },
+   "name": "Eric Shans"
+  },
+  "harmonious mike": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Harmonious Mike"
+  },
+  "sean earl beard": {
+   "bio": "Brooklyn-based post-punk musician; vocalist and guitarist of Weird Magazines and former Plastic Flowers; longtime WIERD Records DJ",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "post-punk",
+    "darkwave",
+    "minimal wave"
+   ],
+   "links": {},
+   "name": "Sean Earl Beard"
+  },
+  "valentin": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "Valentin"
+  },
+  "dino": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "DINO"
+  },
+  "ghost.odt": {
+   "bio": "DJ and producer exploring minimal tech, Latin tech and deep tech; stripped-back grooves, textured percussion and hypnotic energy built for deep connection on the dance floor",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "minimal tech",
+    "latin tech",
+    "deep tech"
+   ],
+   "links": {},
+   "name": "GHOST.ODT"
+  },
+  "kancheli": {
+   "bio": "Georgian producer and Bassiani resident DJ; classic techno and trance blended with modern rhythms; Earthshaketrance EP on Bassiani Records; runs Shin Records with Newa",
+   "checkedAt": "2026-12-11",
+   "followers": {
+    "instagram": 16102
+   },
+   "genres": [
+    "techno",
+    "trance"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/dj_kancheli/"
+   },
+   "name": "KANCHELI"
+  },
+  "maku": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "MAKU"
+  },
+  "monobase": {
+   "bio": "Tel Aviv-born, New York-based DJ and producer; deep, percussive afro house and melodic house with tribal rhythms; resident at Gospel NYC",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "afro house",
+    "melodic house"
+   ],
+   "links": {},
+   "name": "MONOBASE"
+  },
+  "nadav vee": {
+   "bio": "Israeli-born, New York-based DJ; deep house and tech house with melodic techno leanings; longtime resident of Guy Mantzur's Moments brand and label",
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "deep house",
+    "tech house",
+    "melodic techno"
+   ],
+   "links": {},
+   "name": "NADAV VEE"
+  },
+  "rocko": {
+   "checkedAt": "2026-12-11",
+   "followers": {},
+   "genres": [
+    "techno"
+   ],
+   "links": {},
+   "name": "ROCKO"
   }
  }
 }
