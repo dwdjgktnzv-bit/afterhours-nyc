@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:00:00-05:00",
+ "updatedAt": "2026-12-12T09:00:00-05:00",
  "artists": {
   "akua": {
    "bio": "Ghanaian-American DJ from Brooklyn's underground, now Berlin-based; raw groovy techno, machine funk, acid and industrial; Discwoman collective; played Berghain, Dekmantel and Draaimolen",
@@ -20764,6 +20764,179 @@
    ],
    "links": {},
    "name": "ROCKO"
+  },
+  "kahlein": {
+   "name": "KAHLEIN",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "joonie": {
+   "name": "JOONIE",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "olympic pool maintenance": {
+   "name": "OLYMPIC POOL MAINTENANCE",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "max mendes": {
+   "name": "MAX MENDES",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "marc henn": {
+   "name": "MARC HENN",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "mimioux": {
+   "name": "MIMIOUX",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "raven macke": {
+   "name": "RAVEN MACKE",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "steinbock": {
+   "name": "Steinbock",
+   "genres": [
+    "techno"
+   ],
+   "followers": {},
+   "links": {},
+   "checkedAt": "2026-12-12"
+  },
+  "jenna shaw": {
+   "name": "Jenna Shaw",
+   "genres": [
+    "psytechno",
+    "hard techno",
+    "psytrance",
+    "drum and bass"
+   ],
+   "bio": "Austin-based DJ and producer from Laredo, Texas; blends psytrance, techno, hard dance and drum and bass, with releases on Hekate and Psyonik Records",
+   "followers": {
+    "instagram": 6592
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/jenna.shawdj/",
+    "soundcloud": "https://on.soundcloud.com/yXKEmHKGuGWpeWa9A"
+   },
+   "checkedAt": "2026-12-12"
+  },
+  "rinzen": {
+   "name": "Rinzen",
+   "genres": [
+    "melodic techno",
+    "melodic house",
+    "progressive house"
+   ],
+   "bio": "Los Angeles-based producer and DJ Michael Sundius; cinematic melodic techno and house, with releases on mau5trap and This Never Happened, including debut album Bend to the Light",
+   "followers": {
+    "instagram": 50338
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/rinzen/",
+    "tiktok": "https://www.tiktok.com/@rinzenmusic",
+    "soundcloud": "https://soundcloud.com/rinzen",
+    "spotify": "https://open.spotify.com/artist/0kYFb6blNbeBAHaQqyURgI"
+   },
+   "checkedAt": "2026-12-12"
+  },
+  "donis": {
+   "name": "Donis",
+   "genres": [
+    "soulful house",
+    "afro house",
+    "techno",
+    "disco"
+   ],
+   "bio": "Dominican American DJ and producer born and raised in Bushwick, Brooklyn; soulful and afro house, disco and techno, with residencies at Nowadays and The Lot Radio",
+   "followers": {
+    "instagram": 9668
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/donis.bk/"
+   },
+   "checkedAt": "2026-12-12"
+  },
+  "no promises": {
+   "name": "No Promises",
+   "genres": [
+    "ghetto tech",
+    "jersey club",
+    "house",
+    "club"
+   ],
+   "bio": "New York City DJ and edit-maker; ghetto tech, Jersey club, house and R&B edits and mashups, playing regularly across Brooklyn and Manhattan",
+   "followers": {
+    "instagram": 4187
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/nopromises.mp3/",
+    "soundcloud": "https://soundcloud.com/nopromises_mp3"
+   },
+   "checkedAt": "2026-12-12"
+  },
+  "jo_sway": {
+   "name": "jo_sway",
+   "genres": [
+    "techno"
+   ],
+   "bio": "New York City DJ appearing on Brooklyn underground techno and club bills, including Bossa Nova Civic Club and Xanadu",
+   "followers": {
+    "instagram": 4175
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/jo_sway_/"
+   },
+   "checkedAt": "2026-12-12"
+  },
+  "mhmgrams": {
+   "name": "Mhmgrams",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "bio": "Queens-born, New York City-based DJ and photographer playing techno and house on the city's underground club circuit",
+   "followers": {
+    "instagram": 1893
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/mhmgrams/"
+   },
+   "checkedAt": "2026-12-12"
   }
  }
 }
